@@ -29,14 +29,11 @@ jobs:
       - name: JavaScript parity tests (ports must match the Python implementation)
         run: node --test Deployments/tests/core.test.mjs
 
-  deploy:
+  build:
     needs: test
     # GitHub Pages is unavailable for private repositories on the free plan: skip instead of failing.
     if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Assemble the site (frontend + saved models)
@@ -50,5 +47,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
