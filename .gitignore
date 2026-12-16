@@ -1,0 +1,17 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Node
+node_modules/
+gods-eye-view/dist/
+.vite/
+.gev-cache/
+.gev-logs/
+# Secrets and local state
+.env
+*.log
+artifacts/
+# Note: the real dataset in GeoMarket-AI/data IS committed on purpose.

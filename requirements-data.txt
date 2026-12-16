@@ -1,0 +1,4 @@
+# Optional: only needed to REBUILD the dataset from the raw sources (not needed to run the project).
+-r requirements.txt
+rasterio>=1.3     # WorldPop / WorldCover rasters
+duckdb>=1.0       # download the Overture Maps slice

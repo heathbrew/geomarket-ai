@@ -1,0 +1,41 @@
+{
+  "ready": true,
+  "source": "osm+overture",
+  "built_at": "2026-12-16T16:48:24.137614+00:00",
+  "cell_size_m": 500,
+  "n_cells": 1558,
+  "n_pois": 2223,
+  "n_reviews": 0,
+  "sentiment_engine": "lexicon",
+  "data_quality": {
+    "rows": 2223,
+    "missing_coordinates": 0,
+    "outside_bbox": 0,
+    "duplicate_ids": 0,
+    "duplicate_name_location": 0,
+    "missing_source": 0,
+    "missing_name_pct": 7.422402159244265
+  },
+  "synthetic": false,
+  "tier_counts": {
+    "low": 1229,
+    "moderate": 263,
+    "high": 66
+  },
+  "inactive_features": [
+    "infrastructure_growth",
+    "customer_sentiment"
+  ],
+  "overture_file": "places_bhubaneswar_2026-11-18.0.parquet",
+  "overture_candidates": 1781,
+  "overture_added": 1684,
+  "overture_duplicates": 97,
+  "overture_added_by_category": {
+    "restaurant": 672,
+    "college": 454,
+    "hospital": 221,
+    "cafe": 196,
+    "fast_food": 111,
+    "shopping_centre": 30
+  }
+}

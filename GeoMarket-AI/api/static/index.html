@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoMarket AI</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root { --bg:#f6f8fb; --panel:#fff; --ink:#1b2430; --muted:#5f6b7a; --line:#d9e0ea; --brand:#1f3a5f;
+          --accent:#1b8a8f; --high:#22c55e; --mod:#facc15; --low:#94a3b8; --warn:#b45309; --warnbg:#fff7e6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f141b; --panel:#171e28; --ink:#e6ebf2; --muted:#9aa7b8; --line:#2a3544; --brand:#8fb3e6;
+            --accent:#4fd1d6; --warn:#fbbf24; --warnbg:#2a2210; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; align-items:center; gap:16px; padding:10px 16px; background:var(--panel); border-bottom:1px solid var(--line); }
+  header h1 { font-size:17px; margin:0; color:var(--brand); }
+  header .sub { color:var(--muted); font-size:12px; }
+  nav { display:flex; gap:4px; padding:8px 16px 0; background:var(--panel); border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  nav button { border:1px solid transparent; border-bottom:none; background:none; padding:8px 14px; cursor:pointer; color:var(--muted);
+               font:inherit; border-radius:8px 8px 0 0; }
+  nav button[aria-selected="true"] { background:var(--bg); color:var(--brand); border-color:var(--line); font-weight:600; }
+  #banner { margin:12px 16px 0; padding:8px 12px; border:1px solid var(--warn); background:var(--warnbg); color:var(--warn);
+            border-radius:8px; display:none; }
+  main { padding:12px 16px 24px; }
+  .screen { display:none; } .screen.on { display:block; }
+  .grid { display:grid; grid-template-columns: minmax(0,1.4fr) minmax(280px,1fr); gap:14px; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .card h2 { font-size:14px; margin:0 0 8px; }
+  .map { height:480px; border-radius:8px; border:1px solid var(--line); background:#dfe6ee; }
+  label { display:block; margin:8px 0 3px; color:var(--muted); font-size:12px; }
+  select, input[type=text], input[type=range], input[type=file], textarea { width:100%; font:inherit; color:inherit; background:var(--bg);
+          border:1px solid var(--line); border-radius:6px; padding:6px 8px; }
+  button.primary { background:var(--brand); color:#fff; border:none; border-radius:6px; padding:7px 14px; cursor:pointer; font:inherit; margin-top:8px; }
+  @media (prefers-color-scheme: dark) { button.primary { color:#0f141b; } }
+  button.chip { border:1px solid var(--line); background:var(--bg); color:var(--ink); border-radius:999px; padding:3px 10px; cursor:pointer; font:inherit; margin:2px 4px 2px 0; }
+  table { width:100%; border-collapse:collapse; font-size:13px; } th, td { text-align:left; padding:4px 6px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; font-size:12px; }
+  tr.click { cursor:pointer; } tr.click:hover { background:var(--bg); }
+  pre { white-space:pre-wrap; background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:8px; font-size:12.5px; max-height:300px; overflow:auto; }
+  .kv { display:grid; grid-template-columns: auto 1fr; gap:3px 12px; } .kv dt { color:var(--muted); } .kv dd { margin:0; }
+  .tier { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; }
+  .muted { color:var(--muted); } .err { color:#b91c1c; } .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  img.preview { max-width:100%; max-height:160px; border:1px solid var(--line); border-radius:6px; margin-top:6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>GeoMarket AI</h1>
+  <span class="sub">Competitor intelligence and market-opportunity detection · pilot: Bhubaneswar, QSR</span>
+  <span class="sub" style="margin-left:auto"><a id="globe" href="http://localhost:4173/#v=2&lat=20.2961&lon=85.8245&alt=22000&heading=360&pitch=-90&roll=0&l=03" target="_blank" rel="noopener">Open in God's Eye View</a></span>
+</header>
+<nav role="tablist" id="tabs">
+  <button role="tab" data-s="explorer" aria-selected="true">1 Market Explorer</button>
+  <button role="tab" data-s="competitors" aria-selected="false">2 Competitor Intelligence</button>
+  <button role="tab" data-s="vision" aria-selected="false">3 Infrastructure Detection</button>
+  <button role="tab" data-s="opportunity" aria-selected="false">4 Opportunity Map</button>
+  <button role="tab" data-s="analyst" aria-selected="false">5 AI Market Analyst</button>
+</nav>
+<div id="banner"></div>
+<main>
+
+<section class="screen on" id="explorer">
+  <div class="grid">
+    <div class="card"><h2>Select market</h2>
+      <label for="city">City</label><select id="city"><option>Bhubaneswar, Odisha</option></select>
+      <label for="industry">Industry</label>
+      <select id="industry"><option>Quick service restaurants (QSR)</option>
+        <option disabled>Retail (not configured)</option><option disabled>FMCG distribution (not configured)</option></select>
+      <label for="radius">Search radius for clusters and nearby competition: <b id="radiusv">300</b> m</label>
+      <input type="range" id="radius" min="100" max="1000" step="50" value="300">
+      <button class="primary" id="apply">Apply and open Competitor Intelligence</button>
+    </div>
+    <div class="card"><h2>Dataset</h2><dl class="kv" id="dataset"></dl></div>
+  </div>
+</section>
+
+<section class="screen" id="competitors">
+  <div class="grid">
+    <div class="card"><h2>Competitor locations and clusters</h2><div class="map" id="map-comp"></div>
+      <p class="muted" style="margin:6px 0 0">Coloured dots belong to a density cluster; grey dots are isolated outlets.</p></div>
+    <div>
+      <div class="card"><h2>Clustering</h2>
+        <div class="row"><label style="margin:0">Method</label>
+          <select id="method" style="width:auto"><option value="dbscan">DBSCAN</option><option value="hdbscan">HDBSCAN</option></select></div>
+        <div id="comp-summary" class="muted" style="margin-top:8px"></div>
+        <table id="cluster-table"><thead><tr><th>Cluster</th><th>Outlets</th><th>Radius (m)</th></tr></thead><tbody></tbody></table></div>
+      <div class="card" style="margin-top:14px"><h2>Competitors (nearest to selection)</h2>
+        <table id="comp-list"><thead><tr><th>Name</th><th>Cluster</th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="vision">
+  <div class="grid">
+    <div class="card"><h2>Change detection (before and after)</h2>
+      <p class="muted">Two aligned images of the same area. Classical differencing: shadows and season cause false positives.</p>
+      <label for="img-before">Before</label><input type="file" id="img-before" accept="image/*">
+      <label for="img-after">After</label><input type="file" id="img-after" accept="image/*">
+      <button class="primary" id="run-change">Detect changes</button>
+      <div id="change-out" style="margin-top:8px"></div></div>
+    <div class="card"><h2>Object detection and land-use segmentation</h2>
+      <p class="muted">These need trained models. Until a YOLO or SegFormer checkpoint is installed the server says so; nothing is faked.</p>
+      <label for="img-one">Satellite tile</label><input type="file" id="img-one" accept="image/*">
+      <img id="preview" class="preview" alt="" hidden>
+      <div class="row"><button class="primary" id="run-detect">Detect buildings</button>
+        <button class="primary" id="run-seg">Segment land use</button></div>
+      <div id="vision-out" style="margin-top:8px"></div></div>
+  </div>
+</section>
+
+<section class="screen" id="opportunity">
+  <div class="grid">
+    <div class="card"><h2>Location opportunity</h2><div class="map" id="map-opp"></div>
+      <div class="row" style="margin-top:8px" id="tier-filters">
+        <label style="margin:0"><input type="checkbox" value="high" checked> <span class="tier" style="background:var(--high)"></span>High</label>
+        <label style="margin:0"><input type="checkbox" value="moderate" checked> <span class="tier" style="background:var(--mod)"></span>Moderate</label>
+        <label style="margin:0"><input type="checkbox" value="low"> <span class="tier" style="background:var(--low)"></span>Low</label>
+        <label style="margin:0"><input type="checkbox" id="only-under"> Under-served only</label></div></div>
+    <div>
+      <div class="card"><h2>Top locations</h2>
+        <table id="top-table"><thead><tr><th>Cell</th><th>Score</th><th>Tier</th><th>Competitors</th></tr></thead><tbody></tbody></table></div>
+      <div class="card" style="margin-top:14px"><h2>Market intelligence report</h2>
+        <p class="muted" id="report-hint">Click a cell on the map or a row above.</p><pre id="report" hidden></pre></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="analyst">
+  <div class="grid">
+    <div class="card"><h2>Ask the analyst</h2>
+      <p class="muted">Answers come from computed model output with the evidence shown. It does not invent market conclusions.</p>
+      <div id="suggest"></div>
+      <label for="q">Question</label><textarea id="q" rows="2" placeholder="Which areas have the highest restaurant concentration?"></textarea>
+      <button class="primary" id="ask">Ask</button>
+      <div id="answer" style="margin-top:10px"></div></div>
+    <div class="card"><h2>Search customer reviews</h2>
+      <p class="muted" id="search-note">Semantic search over loaded reviews (needs reviews).</p>
+      <input type="text" id="rq" placeholder="e.g. no parking available"><button class="primary" id="rsearch">Search</button>
+      <div id="rout" style="margin-top:8px"></div></div>
+  </div>
+</section>
+
+</main>
+<footer style="padding:10px 16px 20px;color:var(--muted);font-size:12px">
+  Data: © OpenStreetMap contributors (ODbL) · Overture Maps places (CDLA-Permissive-2.0, Apache-2.0, CC0-1.0 per record) ·
+  ESA WorldCover 2021 (CC BY 4.0) · WorldPop 2020 (CC BY 4.0). Third-party place records can be stale; verify before acting.
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+"use strict";
+const $ = (s, r = document) => r.querySelector(s);
+const CENTER = [20.2961, 85.8245];
+const COLORS = { high: "#22c55e", moderate: "#facc15", low: "#94a3b8" };
+const PALETTE = ["#f43f5e", "#3b82f6", "#a855f7", "#f97316", "#14b8a6", "#ec4899"];
+let meta = {}, radius = 300, maps = {}, layers = {}, gridData = null;
+
+function el(tag, props = {}, ...kids) {           // build DOM safely: never innerHTML with data
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) k === "text" ? (n.textContent = v) : n.setAttribute(k, v);
+  for (const c of kids) n.append(c);
+  return n;
+}
+async function api(path, body) {
+  const r = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
+  let data = null; try { data = await r.json(); } catch { /* empty body */ }
+  if (!r.ok) throw new Error((data && data.detail) ? (typeof data.detail === "string" ? data.detail : JSON.stringify(data.detail)) : `HTTP ${r.status}`);
+  return data;
+}
+function say(node, text, cls) { node.replaceChildren(el("div", { text, class: cls || "" })); }
+function table(tbody, rows, onClick) {
+  tbody.replaceChildren(...rows.map((cells) => {
+    const tr = el("tr", onClick ? { class: "click" } : {}, ...cells.map((c) => el("td", { text: String(c) })));
+    if (onClick) tr.addEventListener("click", () => onClick(cells));
+    return tr;
+  }));
+}
+
+// ---- tabs
+function show(id) {
+  document.querySelectorAll(".screen").forEach((s) => s.classList.toggle("on", s.id === id));
+  document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.s === id)));
+  setTimeout(() => { for (const m of Object.values(maps)) m.invalidateSize(); }, 50);
+  if (id === "competitors") loadCompetitors();
+  if (id === "opportunity") loadOpportunity();
+}
+$("#tabs").addEventListener("click", (e) => e.target.dataset.s && show(e.target.dataset.s));
+
+function makeMap(id) {
+  if (typeof L === "undefined") { say($(`#${id}`), "The map library could not be loaded (it needs internet access).", "err"); return null; }
+  const m = L.map(id).setView(CENTER, 12);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap contributors" }).addTo(m);
+  maps[id] = m; return m;
+}
+
+// ---- 1 explorer
+async function loadMeta() {
+  const h = await api("/api/health"); meta = h.meta || {};
+  const dl = $("#dataset"); dl.replaceChildren();
+  const rows = [["Source", meta.source], ["Built", meta.built_at], ["Grid cells (500 m)", meta.n_cells], ["Points of interest", meta.n_pois],
+    ["Reviews", meta.n_reviews], ["Sentiment engine", meta.sentiment_engine],
+    ["Tiers (high / moderate / low)", meta.tier_counts ? `${meta.tier_counts.high || 0} / ${meta.tier_counts.moderate || 0} / ${meta.tier_counts.low || 0}` : "-"],
+    ["Features switched off", (meta.inactive_features || []).join(", ") || "none"]];
+  for (const [k, v] of rows) dl.append(el("dt", { text: k }), el("dd", { text: v ?? "-" }));
+  const b = $("#banner");
+  if (meta.synthetic) { b.textContent = "SYNTHETIC DEMO DATA: scores are not real market intelligence."; b.style.display = "block"; }
+  else if ((meta.inactive_features || []).length) { b.textContent = `Real data. Switched off for lack of variation: ${meta.inactive_features.join(", ")}.`; b.style.display = "block"; }
+  else b.style.display = "none";
+}
+$("#radius").addEventListener("input", (e) => { radius = +e.target.value; $("#radiusv").textContent = radius; });
+$("#apply").addEventListener("click", () => show("competitors"));
+
+// ---- 2 competitors
+async function loadCompetitors() {
+  const m = maps["map-comp"] || makeMap("map-comp"); if (!m) return;
+  try {
+    const d = await api("/api/market/clusters", { method: $("#method").value, eps_m: radius, min_samples: 3 });
+    layers.comp && layers.comp.remove();
+    layers.comp = L.layerGroup().addTo(m);
+    const names = [];
+    for (const f of d.geojson.features) {
+      const [lon, lat] = f.geometry.coordinates, c = f.properties.cluster;
+      L.circleMarker([lat, lon], { radius: 6, color: "#222", weight: 1, fillColor: c >= 0 ? PALETTE[c % PALETTE.length] : "#cbd5e1", fillOpacity: 0.9 })
+        .bindTooltip(`${f.properties.name} (${c >= 0 ? "cluster " + c : "isolated"})`).addTo(layers.comp);
+      names.push([f.properties.name, c >= 0 ? `cluster ${c}` : "isolated"]);
+    }
+    for (const c of d.clusters) L.circle([c.latitude, c.longitude], { radius: c.radius_m + 60, color: PALETTE[c.cluster_id % PALETTE.length], weight: 2, fill: false, dashArray: "4" }).addTo(layers.comp);
+    $("#comp-summary").textContent = `${d.n_competitors} QSR competitors; ${d.n_clustered} in ${d.clusters.length} clusters (${d.method}, radius ${d.eps_m} m).`;
+    table($("#cluster-table tbody"), d.clusters.map((c) => [`#${c.cluster_id}`, c.size, Math.round(c.radius_m)]),
+      (r) => { const c = d.clusters.find((x) => `#${x.cluster_id}` === r[0]); m.setView([c.latitude, c.longitude], 15); });
+    table($("#comp-list tbody"), names.slice(0, 40));
+  } catch (e) { say($("#comp-summary"), e.message, "err"); }
+}
+$("#method").addEventListener("change", loadCompetitors);
+
+// ---- 3 vision
+const b64 = (file) => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(",")[1]); r.onerror = rej; r.readAsDataURL(file); });
+$("#img-one").addEventListener("change", (e) => { const f = e.target.files[0], p = $("#preview"); if (f) { p.src = URL.createObjectURL(f); p.hidden = false; } });
+$("#run-change").addEventListener("click", async () => {
+  const out = $("#change-out"), a = $("#img-before").files[0], b = $("#img-after").files[0];
+  if (!a || !b) return say(out, "Choose both images.", "err");
+  try {
+    const d = await api("/api/vision/change", { before_b64: await b64(a), after_b64: await b64(b) });
+    out.replaceChildren(el("div", { text: `Changed area: ${(d.changed_fraction * 100).toFixed(2)}% · growth index ${d.growth_index.toFixed(2)} · ${d.regions.length} region(s)` }),
+      ...d.regions.slice(0, 8).map((r) => el("div", { class: "muted", text: `bbox ${r.bbox.join(", ")} · ${r.area_px} px` })));
+  } catch (e) { say(out, e.message, "err"); }
+});
+async function oneImage(path) {
+  const out = $("#vision-out"), f = $("#img-one").files[0];
+  if (!f) return say(out, "Choose an image.", "err");
+  try {
+    const d = await api(path, { image_b64: await b64(f) });
+    out.replaceChildren(el("pre", { text: JSON.stringify(d, null, 2) }));
+  } catch (e) { say(out, e.message, "err"); }
+}
+$("#run-detect").addEventListener("click", () => oneImage("/api/vision/detect"));
+$("#run-seg").addEventListener("click", () => oneImage("/api/vision/segment"));
+
+// ---- 4 opportunity
+const tierOn = () => [...document.querySelectorAll("#tier-filters input[value]")].filter((i) => i.checked).map((i) => i.value);
+function drawGrid() {
+  const m = maps["map-opp"]; if (!m || !gridData) return;
+  layers.grid && layers.grid.remove();
+  const tiers = new Set(tierOn()), under = $("#only-under").checked;
+  const feats = gridData.features.filter((f) => tiers.has(f.properties.tier) && (!under || f.properties.underserved));
+  layers.grid = L.geoJSON({ type: "FeatureCollection", features: feats }, {
+    style: (f) => ({ color: f.properties.underserved ? "#fff" : COLORS[f.properties.tier], weight: f.properties.underserved ? 2 : 1,
+                      fillColor: COLORS[f.properties.tier], fillOpacity: f.properties.tier === "low" ? 0.2 : 0.55 }),
+    onEachFeature: (f, l) => { l.bindTooltip(`${f.properties.grid_id}: ${f.properties.score.toFixed(1)}`); l.on("click", () => report(f.properties.grid_id)); },
+  }).addTo(m);
+  const top = [...feats].sort((a, b) => b.properties.score - a.properties.score).slice(0, 10);
+  table($("#top-table tbody"), top.map((f) => [f.properties.grid_id, f.properties.score.toFixed(1), f.properties.tier + (f.properties.underserved ? " · under-served" : ""), f.properties.competitors]),
+    (r) => report(r[0]));
+}
+async function loadOpportunity() {
+  const m = maps["map-opp"] || makeMap("map-opp"); if (!m) return;
+  try { gridData = await api("/api/market/grid?tier=high&tier=moderate&tier=low"); drawGrid(); } catch (e) { say($("#report-hint"), e.message, "err"); }
+}
+document.querySelectorAll("#tier-filters input").forEach((i) => i.addEventListener("change", drawGrid));
+async function report(gridId) {
+  const pre = $("#report"); $("#report-hint").textContent = `Report for ${gridId}`;
+  try {
+    const d = await api("/api/market/report", { grid_id: gridId });
+    pre.textContent = d.markdown; pre.hidden = false;
+    const f = gridData.features.find((x) => x.id === gridId);
+    if (f && maps["map-opp"]) { const [lon, lat] = f.geometry.coordinates[0][0]; maps["map-opp"].panTo([lat + 0.002, lon + 0.002]); }
+  } catch (e) { say($("#report-hint"), e.message, "err"); pre.hidden = true; }
+}
+
+// ---- 5 analyst
+const SUGGEST = ["Which areas have the highest restaurant concentration?", "Which locations have relatively low competitor density?",
+  "Which areas have strong commercial infrastructure?", "Why is the top cell attractive?", "What are customers complaining about?"];
+$("#suggest").append(...SUGGEST.map((s) => { const b = el("button", { class: "chip", text: s, type: "button" }); b.addEventListener("click", () => { $("#q").value = s; ask(); }); return b; }));
+async function ask() {
+  const out = $("#answer"), q = $("#q").value.trim(); if (q.length < 3) return say(out, "Type a question.", "err");
+  try {
+    const d = await api("/api/market/analyst", { question: q });
+    const kids = [el("p", { text: d.answer })];
+    if (d.evidence && d.evidence.length) {
+      const cols = Object.keys(d.evidence[0]);
+      kids.push(el("table", {}, el("thead", {}, el("tr", {}, ...cols.map((c) => el("th", { text: c })))),
+        el("tbody", {}, ...d.evidence.map((r) => el("tr", {}, ...cols.map((c) => el("td", { text: typeof r[c] === "object" ? JSON.stringify(r[c]) : String(r[c]) })))))));
+    }
+    kids.push(el("p", { class: "muted", text: `Intent: ${d.intent}` }));
+    out.replaceChildren(...kids);
+  } catch (e) { say(out, e.message, "err"); }
+}
+$("#ask").addEventListener("click", ask);
+$("#rsearch").addEventListener("click", async () => {
+  const out = $("#rout"), q = $("#rq").value.trim(); if (q.length < 2) return;
+  try {
+    const d = await api("/api/nlp/search", { query: q, k: 5 });
+    out.replaceChildren(...d.results.map((r) => el("p", { text: `${r.score.toFixed(2)} · ${r.business_name || ""}: ${r.review_text}` })));
+  } catch (e) { say(out, e.message, "err"); }
+});
+
+loadMeta().catch((e) => { $("#banner").textContent = "Backend not reachable: " + e.message; $("#banner").style.display = "block"; });
+</script>
+</body>
+</html>

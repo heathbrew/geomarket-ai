@@ -1,0 +1,540 @@
+poi_id,name,brand,category,latitude,longitude,source,collected_at,license,geo_accuracy_m
+osm_node_1851143256,Cafe Coffee Day,,cafe,20.2507694,85.8361683,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2365780033,"GC, OFSDP / Training Block, FTS",,commercial,20.2730645,85.7818625,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2392354968,,,commercial,20.2734468,85.7821764,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2392354990,,,commercial,20.2733284,85.7814522,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2417736889,Refreshment Room,,restaurant,20.2663035,85.8432521,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2417736912,"food plaza, Bhubaneswar",,fast_food,20.2670458,85.8438339,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2445342986,IMS SUM Hospital,,hospital,20.2834826,85.7696633,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2445343009,Institute of Dental Sciences,,hospital,20.2828486,85.7673727,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2460048667,Lunch,,restaurant,20.2724831,85.7838249,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2470858439,Maa Durga,,restaurant,20.2587867,85.7915369,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2546627686,Kandhagiri Restaurant,,restaurant,20.2606749,85.7871538,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2546627744,,,restaurant,20.2604888,85.7893661,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2602704124,Biryani Hubs,,fast_food,20.2725108,85.7835271,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2695977215,Maa Mangala,,restaurant,20.2721512,85.7836504,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2695977219,Som Veg Tiffin,,fast_food,20.2723877,85.7832427,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2895060545,Bari International Hotel,,restaurant,20.2926006,85.8132244,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2895067339,Xavier Institute of Management,,college,20.3086099,85.819474,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2895073909,,,hospital,20.3057095,85.8316524,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2895081596,Regional College of Management,,college,20.3121945,85.81822,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2908645407,,,residential,20.2735156,85.7824287,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2908645414,,,residential,20.273679,85.7825601,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2908645416,,,cafe,20.2722644,85.778235,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2908645445,,,cafe,20.2723751,85.7829342,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2923298964,Mayfair Convention Hall,,commercial,20.2997405,85.8198765,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2928864947,Parcel Office,,commercial,20.2681895,85.8447137,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2928932109,Lion's Eye Hospital,,hospital,20.2932299,85.8114232,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2934142991,,,hospital,20.2728258,85.7951552,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2935019177,"City Womens College,",,college,20.2702357,85.8070106,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2935070101,kids hospital ground,,hospital,20.2442831,85.7851433,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2935160878,,,cafe,20.2440062,85.7868658,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2935225098,indu house,,residential,20.248605,85.7688412,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2959979043,Rajdhani College,,college,20.2764026,85.7980541,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2991992220,Murga,,fast_food,20.2721183,85.7810594,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2991992222,Canteen,,restaurant,20.2756724,85.7765991,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_2997273638,,,fast_food,20.275899,85.7766006,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_3098360355,Nursing college,,college,20.2778044,85.8421363,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_3134943544,Zenith Clinic,,hospital,20.2610038,85.7863147,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_3247314576,Pizza Hut,,restaurant,20.2784745,85.8456651,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_3247470324,,,restaurant,20.2609245,85.7867103,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_3557961254,,,fast_food,20.3082981,85.8471645,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_3727012943,,,residential,20.3565682,85.8381883,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_3777142424,Apollo Hospitals,,hospital,20.305642,85.8316432,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_3777142895,Shree Hospitals,,hospital,20.2483697,85.8415191,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_3817347803,IDCO Tower 2000,,commercial,20.3056694,85.8540282,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_4185008303,,,restaurant,20.2689834,85.8420311,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_4185015890,Melting Pot,,restaurant,20.2685052,85.8436794,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_4185016093,Treat Restaurant,,restaurant,20.2689509,85.8408055,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_4185016094,Vineeth's South Indian Restaurant and Sweets,,restaurant,20.2693525,85.8418418,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_4527858853,Pizzaliano,,restaurant,20.2607484,85.8388312,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_4551340654,KFC,KFC,fast_food,20.2987484,85.8233337,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_4716604520,ITER,,university,20.2502972,85.8000303,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_4794225133,Care hospital unit 2,,hospital,20.3214309,85.8128616,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_4814294886,subas institute of technology,,university,20.3231299,85.8181776,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_5530476883,Maa Mahema Dhaba,,restaurant,20.2915417,85.8192837,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_5598274156,Tiki Bhai Garam Masala,,fast_food,20.2808843,85.8268919,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_5846842385,Truptee,,restaurant,20.2588786,85.8419619,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_5851399188,The Taste,,restaurant,20.2412696,85.8410462,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_5857412186,Biriany Bhubaneswar,,restaurant,20.2787752,85.8449341,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_5857412187,Bocca Cafe,,cafe,20.2692954,85.8419605,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_5857412188,Bocca Café,,cafe,20.269435,85.8414405,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6155336087,Hare Krishna veg restaurant,,restaurant,20.2694807,85.8414768,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6545148585,Food street,,fast_food,20.2793793,85.8421982,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6806621272,Symphony Mall,,shopping_centre,20.3229675,85.882034,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6806676298,Pizza Hut Delivery,Pizza Hut,fast_food,20.3534821,85.8262719,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6809957015,Hookie Dookie,,restaurant,20.3532357,85.8251213,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6809957016,Ma Sarala Sweets,,fast_food,20.3531892,85.825981,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6809957017,The Kanopy,,restaurant,20.3531992,85.8252286,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6809957018,Domino's,Domino's,fast_food,20.353286,85.8244401,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6964508310,Riverside,,restaurant,20.2032917,85.8780253,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_6996191603,Venus Inn Restaurant,,restaurant,20.256833,85.8358972,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7051098081,Jagannath Hospital,,hospital,20.2899524,85.8448559,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7051124622,Jagannath Seva Sadan,,hospital,20.2605818,85.8372905,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7051296367,Millenium Hospitals Private Limited,,hospital,20.2859719,85.807323,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7053681974,"Lions Eye Hospital, Khordha",,hospital,20.293277,85.8117187,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7053772988,Sanjeevani Medicare,,hospital,20.2322348,85.8414093,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7059164419,Matrenity Care Hospital,,hospital,20.2943263,85.8441536,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7062152957,Utkal Ayurveda Pratisthan,,hospital,20.2654456,85.8330927,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7068857140,Satayu Hospital and Diabetic Research Centre,,hospital,20.2635981,85.8467915,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7078964748,Pradyumna Bal Memorial Hospital (Kalinga Inst Of Medical Sciences),,hospital,20.3534661,85.8154891,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7079057896,Sparsh Hospital & Critical Care Pvt. Ltd.,,hospital,20.2953994,85.8433176,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7079232145,"Hi Tech Medical College, Bhubaneswar",,hospital,20.3039069,85.87846,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7079268142,Hemlata Hospitals and Research Centre,,hospital,20.3159425,85.8168758,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7081521249,Padma Hospital,,hospital,20.2718248,85.8493111,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7081686541,Ayush Hospital,,hospital,20.2961441,85.8341166,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7081686566,Lv Prasad Eye Institute,,hospital,20.3464101,85.8161745,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7081842631,Deepak Clinic And Nursing Home,,hospital,20.2922322,85.8447242,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7081843200,Neelachal Hospital Pvt Ltd - Bhubaneshwar,,hospital,20.2707865,85.8454296,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7085358079,Annapurna Memorial Hospital,,hospital,20.2464631,85.836615,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7085479263,Kar Vision Eye Hospital,,hospital,20.2797771,85.8442306,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7085481906,Aditya Ashwini Hospital,,hospital,20.3302101,85.8224773,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7085703183,Kanungo Insitute Of Diabetes Specialities,,hospital,20.2450522,85.7851317,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7085744484,Vision Care Eye Hospital,,hospital,20.284683,85.8496208,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7087304436,Ananta Jyot Eye Hospital,,hospital,20.3149112,85.8216242,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7087304446,Bhubaneswar Medical Research Institute and Nursing Home,,hospital,20.3219121,85.8198577,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7159758485,Esplanade,,shopping_centre,20.2915925,85.8562713,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7159763585,Gunjan Palace Apartments,,residential,20.2907511,85.8567293,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7159763685,Esplanade,,shopping_centre,20.2912139,85.8560073,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7206421468,Hosp. Nuabanta,,hospital,20.3688686,85.8573443,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7212038213,Secretariate Zonal Dispensary,,hospital,20.2739449,85.8384629,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7492002839,mani trivuban cafe,,cafe,20.3689312,85.8338938,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7701568085,Janani Hospital,,hospital,20.2169039,85.8524348,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7701568099,Muncipal Hospital,,hospital,20.2309511,85.8420358,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7701568125,Sara Hospital,,hospital,20.2349312,85.8429377,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7701568138,Sara Gastro & Laparoscopic Hospital,,hospital,20.2375006,85.840364,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7701747908,Government Hospital,,hospital,20.3778991,85.8884547,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755694,Shrushti Hospital,,hospital,20.2624874,85.7955432,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755697,Government Ayurvedic Hospital,,hospital,20.260842,85.787017,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755704,Eye Hospital,,hospital,20.3519588,85.8265447,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755707,Advanced Eye Care Hospital,,hospital,20.278541,85.7948213,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755713,Bhubaneshwar Hospital,,hospital,20.3339609,85.8097418,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755715,Baidyanath Memorial Hospital,,hospital,20.342354,85.823371,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755718,Pen Hospital,,hospital,20.3474462,85.824008,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755720,ECOS Rotary Royal Eye Hospital,,hospital,20.358408,85.831932,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755721,L V Prasad Eye Hospital,,hospital,20.3510921,85.8252999,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755724,Chandrasekharpur Hospital,,hospital,20.3294222,85.8177743,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755726,Gastro and Kidney Hospital,,hospital,20.324962,85.8202648,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755730,Netralaya Eye Hospital,,hospital,20.3149518,85.8214376,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755731,Health Point Hospital,,hospital,20.3257458,85.8191438,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755732,Apex Hospital and Maternity Centre,,hospital,20.2730944,85.7986267,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755734,Vision Care Eye Hospital,,hospital,20.3642234,85.7971041,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755738,Utkal Hospital,,hospital,20.3227673,85.8004875,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755742,Central Hospital,,hospital,20.3211842,85.8355564,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755743,Government Hospital,,hospital,20.3286739,85.8180427,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755745,Maxfort Hospital,,hospital,20.339782,85.821066,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755746,Baramunda Hospital,,hospital,20.272165,85.802735,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755749,City Primary Hospital,,hospital,20.328592,85.838564,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755755,Government Hospital,,hospital,20.3302566,85.814219,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755759,Baramunda Homeopathy Hospital,,hospital,20.2670943,85.7994011,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755761,Rotary Eye Hospital,,hospital,20.3577862,85.8329288,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755763,Sun Hospital Information Centre,,hospital,20.332058,85.8185398,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755768,Ayurprakruthi Ayurveda Hospital,,hospital,20.260142,85.785748,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709755769,Mamata Hospital,,hospital,20.3216263,85.8175039,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970631,Trinity Neuro Hospital and Trauma Centre,,hospital,20.2950416,85.8397433,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970637,Dr. Agarwal's Eye Hospital,,hospital,20.2870276,85.8465823,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970640,Satyam Hospital,,hospital,20.2590446,85.8366439,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970642,Gastro and Kidney Care Hospital,,hospital,20.2878308,85.8106459,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970644,Buxi Jagabandhu Bidyadhar Junior College,,college,20.2548382,85.8456567,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970648,Lath ENT Centre,,hospital,20.2814711,85.8554075,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970654,Sunshine Hospital,,hospital,20.2690649,85.8483738,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970657,Astang Ayurvedic Hospital,,hospital,20.241578,85.806084,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970658,Global Hospital,,hospital,20.2727519,85.835778,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970660,ASG Eye Hospital,,hospital,20.2746478,85.8456043,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970662,Global Health Care,,hospital,20.2609261,85.838825,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970665,National City Medical,,hospital,20.2813207,85.8480983,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970667,Sanjeevani Panchakarma Center and Piles Clinic,,hospital,20.2873182,85.8593787,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970675,Santosh Memorial Hospital and Rehabilitation Centre,,hospital,20.2983865,85.8201822,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970677,Power Hospital,,hospital,20.2940895,85.8365902,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970678,Vikash Hospital,,hospital,20.2581158,85.8461782,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970679,Amri Hospitals,,hospital,20.2880923,85.8466525,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970682,Government Hospital,,hospital,20.246205,85.8081203,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970685,Shharc Homeopathy Hospital,,hospital,20.2825278,85.8574992,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970693,Sundarpada Hospital,,hospital,20.2319766,85.8156911,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970695,Laxmi Hospital,,hospital,20.2364792,85.8130762,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970700,Ananya Hospital,,hospital,20.2610106,85.8513634,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970704,Police Hospital,,hospital,20.2937411,85.8259064,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970706,Shishu Bhavan Hospital,,hospital,20.2545983,85.8320433,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970708,Government Ayurvedic Hospital,,hospital,20.2525266,85.8380208,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970718,Government Hospital,,hospital,20.294308,85.81368,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7709970720,Satyam Hospital,,hospital,20.2973352,85.8165439,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7712928904,The Coffee Club,The Coffee Club,cafe,20.3342198,85.8215316,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_7996680825,Oishi Fresh | Fastfood Restaurant | Bhubaneswar,,restaurant,20.2838158,85.8330021,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8870030863,AIIMS Hospital,,hospital,20.2317351,85.7736749,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8870030865,Vivekananda Hospital,,hospital,20.2792952,85.8002264,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910052407,Rajmanohar Residency,,residential,20.3715722,85.8284112,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910078096,PAVILION,,restaurant,20.3779846,85.8278886,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910080807,GDS Tower,,residential,20.3757079,85.8301793,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910082117,Maruti Residency Appartment,,residential,20.3755226,85.8265153,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910095376,Skytech Infinity,,residential,20.3660443,85.8274842,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910095946,C S S HOMES,,residential,20.3702446,85.8328057,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910097620,MM ROYAL TOWER,,residential,20.3647086,85.8279305,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910098545,Mani Tirumala Apartment,,residential,20.3682169,85.8332177,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910100019,Sai rose apartment,,residential,20.3649822,85.8274928,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910101274,CANDLE NIGHT,,restaurant,20.366503,85.8306771,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_8910103336,Khopcha,,restaurant,20.3562709,85.8270954,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_9090591536,"The Lassi Corner, Kalinga Nagar",,cafe,20.2676319,85.7533162,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_9945795218,Gunjan Palace Apartments,,residential,20.2905758,85.85666,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10131747249,NIFT Faculty Residential Quarters,,residential,20.3517932,85.8173568,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10132160148,The Chai Corner,,cafe,20.3535836,85.8230521,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10134178321,,,residential,20.3509634,85.8353399,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10134422141,,,residential,20.3512523,85.8359388,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10134513637,National Institute Of Fashion Technology,,college,20.3508722,85.8182992,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10134612799,FD Block NIFT Bhubaneswar,,college,20.3516715,85.8183142,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10134662141,NIFT Cafe,,cafe,20.3510327,85.818628,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10134662142,NIFT Canteen,,cafe,20.3506109,85.8178785,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10134662430,Basketball court,,college,20.3505804,85.8182607,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10136605968,Regal Dove,,residential,20.351517,85.8334346,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10136624715,Subhalaxmi Enclave,,residential,20.3598395,85.8379962,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10136624716,Ethics Amrit,,residential,20.3585153,85.8381201,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10136643417,Bhagyalaxmi Enclave,,residential,20.3571871,85.8386574,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10136643418,,,residential,20.3591902,85.838098,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10136659404,Angel Great,,residential,20.3516701,85.8331138,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10136679934,Subhashree Variety Store,,cafe,20.3511848,85.8366952,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10137547403,Star Club,,residential,20.3522327,85.8363313,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10137551062,Sunrise Aulata Residency,,residential,20.3510369,85.8349271,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10138310917,Truptee Veg Restaurant,,restaurant,20.2590521,85.841902,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10147630768,KIIT Main Gate Security Room,,university,20.3534889,85.8192844,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10608553462,Orion Cafe,,cafe,20.3528416,85.8245336,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10733627764,MANU OMFED,,fast_food,20.2630288,85.8215637,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_10944380522,Machharanka,,restaurant,20.2978248,85.8233054,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_11310080286,Chancellor Restaurant,,restaurant,20.2819155,85.8265409,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_11311562525,Spice Heaven Family restaurant,,restaurant,20.2623424,85.8376048,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_11425364615,PG Parathe Waali,,restaurant,20.2758082,85.8168514,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_11425364618,VARENYA'S - FOOD ARENA,,restaurant,20.2764783,85.8186509,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_11436354863,Pride Kitchen,,fast_food,20.2634134,85.8384756,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_11508272367,D N Pallaciya,,residential,20.3500552,85.7699826,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_11508346868,Bangalore Express,,restaurant,20.3654,85.7903123,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_11649275387,Downtown Bistro & Cafe,,cafe,20.2861534,85.7725597,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_12260534585,Burger King,Burger King,fast_food,20.256441,85.8392656,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_12260534586,Pizza Hut,Pizza Hut,restaurant,20.2565095,85.8392893,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_12260534587,KFC,KFC,fast_food,20.2565678,85.839355,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_12271083459,KFC,KFC,fast_food,20.2768314,85.8438886,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_12292956255,Acrux park estate,,residential,20.254209,85.8295008,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_12438707817,Hotel Bapun,,restaurant,20.3109757,85.818807,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_12551761128,,,restaurant,20.2573362,85.8399883,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13130957846,Manomay-Kolkata’s Sweetest Side,,restaurant,20.2798106,85.854908,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13238405324,Institute of Mathematics and Applications,,college,20.3168204,85.7779122,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13277355947,Khushi Basera,,residential,20.3129247,85.8832262,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13286405632,Tea Stall,,cafe,20.3198836,85.8823204,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13288327547,Badshah Family Dhaba,,restaurant,20.3187002,85.8809575,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13337081501,Res palm restaurant,,restaurant,20.2944224,85.8267396,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13337081901,Hotel bhadrani,,restaurant,20.2940779,85.8272908,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13337085903,Red palm restaurant,,restaurant,20.2944224,85.8267396,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13337134202,Burger Kig,,fast_food,20.2985652,85.8234278,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13357722302,Hotel Num Num,,restaurant,20.2966426,85.8324856,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13357726601,Thali Junction,,restaurant,20.296674,85.8328299,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13546459613,IGKC Multispecialty Hospital,,hospital,20.2743362,85.7640308,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13672135400,Coffee corruption,,cafe,20.2690534,85.8398785,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13685544650,,,restaurant,20.2934315,85.8259102,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13685544652,,,hospital,20.3117544,85.82119,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13685544653,,,cafe,20.3114261,85.8176693,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13685544655,,,fast_food,20.3073532,85.8181843,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13765607984,SnackCasa,,cafe,20.3147969,85.8231026,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13834378201,Cafe 16,,cafe,20.280625,85.8454393,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_13957746754,Tandooriwala,,restaurant,20.3428863,85.8197948,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_14040461150,Genesis Healing Centre,,hospital,20.3633402,85.8262366,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_14298781954,Hotel Shree Foods,,restaurant,20.3099845,85.8744062,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_node_14386359501,Sai Baba Chat,,fast_food,20.3086916,85.8709773,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,15
+osm_way_26754511,Institute of Physics,,college,20.3087242,85.830765,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_26754727,Rama Devi Womens College,,college,20.2911795,85.8410447,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_26764994,BJB College,,college,20.2533367,85.8426999,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_230783561,OFSDP,,commercial,20.2730781,85.7824683,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_230783562,SFTRI,,college,20.2731165,85.7817573,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_230784857,Odisha University Of Technology And Research,,university,20.2771485,85.7766474,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_236359578,Manipal Hospital Bhubaneswar,,hospital,20.2601832,85.7774817,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_236511871,"K7, Kalinga Nagar",,residential,20.267648,85.7625954,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_236511873,Kandhagiri Enclave,,residential,20.255904,85.7782994,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_236511875,Sri Satya Sai Enclave,,residential,20.2581031,85.7770814,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_236511878,Ghatikia,,residential,20.2669691,85.7690327,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_239530646,Pantaloons,,shopping_centre,20.2940084,85.8427511,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_243379011,,,residential,20.2628648,85.7645058,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_243379017,,,residential,20.2623119,85.7645232,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_243379019,,,residential,20.2625881,85.7645165,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_243379033,,,residential,20.263146,85.7644964,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_279038113,BMC Bhawani Mall,,shopping_centre,20.2866509,85.8469341,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_286062418,,,residential,20.2612617,85.7773359,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_286062419,,,residential,20.260767,85.776969,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_286062420,,,residential,20.2612203,85.7768973,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_286062421,,,residential,20.2607472,85.777416,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_286085576,Chandrama Complex,,residential,20.2705715,85.844257,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_287227916,Brindavan Enclave,,residential,20.269803,85.7835316,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_289339580,SWARNA HOSPITAL,,hospital,20.2994548,85.8206759,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_289340025,Pal Heights Mall,,shopping_centre,20.2985834,85.8229965,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_289349935,Kalinga Hospital,,hospital,20.3132881,85.8186217,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_289993444,city women's college,,college,20.2701366,85.8070769,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_291503713,,,residential,20.234469,85.8765539,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_292023352,,,commercial,20.293931,85.8128789,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_292410136,Ananta Nissan,Nissan,commercial,20.3367754,85.8825947,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_292410145,Super Sales Chevrolet,Chevrolet,commercial,20.3489368,85.885651,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_292410146,Utkal Hyundai,Hyundai,commercial,20.3506325,85.887546,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_292410147,Volkswagen Bhubaneswar,Volkswagen,commercial,20.3327253,85.8831587,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_305234644,,,restaurant,20.2839853,85.8346847,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_305236763,Sports Botique,,commercial,20.2689641,85.8418174,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_306969820,,,commercial,20.3003561,85.8524417,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_310057737,IDCO Tower,,commercial,20.2886456,85.842082,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_317653316,,,commercial,20.2883848,85.8420373,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_318330495,Forum Mart,,commercial,20.2781961,85.8454093,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_329884911,CAC Institute,,college,20.2840652,85.8078824,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_340644738,Capital Hospital (Bhubaneswar),,hospital,20.2601247,85.8227126,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_362008701,Academic Building IIIT-BH,,residential,20.2947447,85.7435103,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_379307204,,,residential,20.2426924,85.8048081,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_379307205,,,residential,20.2426564,85.805045,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_379307206,,,residential,20.2426272,85.8051679,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_379307207,,,residential,20.2425262,85.8049118,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_379307208,,,residential,20.2424975,85.8050287,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_379307209,,,residential,20.2424652,85.8051598,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_387073949,,,residential,20.2873908,85.8139809,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_387073951,,,residential,20.287541,85.8136818,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_388197970,,,residential,20.3512976,85.8243399,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_395340472,"International Institute of Information Technology, Bhubaneswar",,college,20.2944307,85.7438816,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_404417700,Harshapriya Enclave,,residential,20.3256042,85.8405747,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_404418175,DHPL Homes,,residential,20.3266615,85.840615,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_466589448,Utkal University,,university,20.3028539,85.8428843,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_466593893,Institute of Minerals and Materials Technology (IMMT),,college,20.3011744,85.8281463,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_466594727,ESI Hospital,,hospital,20.3003264,85.8208004,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_467102390,Utkal Heights Tower 2,,residential,20.3349991,85.8854651,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_468673466,Utkal Heights Tower 1,,residential,20.3342786,85.8854386,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_468684146,Z1 Apartment Complex,,residential,20.3668161,85.8352402,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_468697063,Forum Mart,,commercial,20.2783996,85.8454619,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_468715617,,,residential,20.2702337,85.8473675,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_490263014,Rajdhani College,,college,20.2764119,85.7977768,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_490265841,"AIIMS, Bhubaneswar",,hospital,20.2312541,85.7740685,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_490266389,Central Horticultural Experimental Station (IIHR),,college,20.2417116,85.7815759,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_491040107,Institute of Technical Education & Research (SOA University),,university,20.2478061,85.8012646,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_532383876,Aparti Enclave,,residential,20.3274758,85.8400272,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_532385917,Ahalya Enclave,,residential,20.328135,85.8399916,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_537948544,,,residential,20.2966662,85.7791795,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_585822167,SBI staff quarters D-block,,residential,20.2815916,85.8261925,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_585822169,SBI Staff quarters,,residential,20.2811726,85.8261144,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_585822179,SBI staff quarters,,residential,20.2807731,85.8272461,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_585873952,Unit-4 Govt. Hospital,,hospital,20.2798851,85.8271871,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_585873959,SBI guest house,,residential,20.2810741,85.8262785,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_585873961,Jyotsna Garden Apartment,,residential,20.2820889,85.8258533,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_585873963,,,residential,20.2824917,85.8261111,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_585873964,SS The Mart,,shopping_centre,20.2848183,85.8264014,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_658512800,,,college,20.3352486,85.8508024,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_693559151,AuroIN LLC,,commercial,20.3491353,85.8077562,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_728999872,Mahabinayak Puram,,residential,20.3572936,85.8303382,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_746487585,,,commercial,20.2710725,85.8304792,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_746487586,Raj Bhavan,,residential,20.2711974,85.8184495,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_746538681,,,residential,20.2724152,85.8245537,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_746538692,Utkala Sangita Mahavidyalaya,,university,20.274381,85.8334251,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_800989777,malvwa,,cafe,20.3676929,85.8314865,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_821310386,Krishna Vihar,,residential,20.2529947,85.7797881,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_825753935,,,shopping_centre,20.2962322,85.8252085,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_838650787,,,residential,20.2509004,85.8330751,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_838652479,,,residential,20.250685,85.8333441,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_857738245,Oishi Fresh | Fastfood Restaurant | Bhubaneswar,,restaurant,20.2838054,85.8330034,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_869011101,,,residential,20.3372951,85.8849642,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_869011102,,,residential,20.3351275,85.8866386,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_962285577,Subhadra Apartment,,residential,20.3622557,85.8295289,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1043464923,ITER Cafeteria,,fast_food,20.248166,85.8024055,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1073526919,Viswanath Enclave,,residential,20.3364031,85.8277201,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1082942208,,,residential,20.2800102,85.8467269,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1083088211,H & M and Queens Collection,,commercial,20.2877707,85.8435415,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1086769542,LIC JEEVAN ANAND APARTMENT,,residential,20.2610217,85.7775281,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1107637283,NIFT Bhubaneswar Campus,,college,20.3507101,85.8178206,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1109132946,KIIT Campus 6 (Main Campus),,university,20.3529235,85.8201539,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1116766868,,,residential,20.3264974,85.8138608,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1116766869,,,residential,20.3265808,85.8135307,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1116766871,,,residential,20.3256967,85.8132663,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1125042877,Mahima Plaza,,residential,20.3166869,85.8841674,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1139255374,Sara Gastro & Laparoscopic Hospital,,hospital,20.2539844,85.8458422,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1162110956,,,commercial,20.3534947,85.8376168,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1201237787,,,commercial,20.2312065,85.8398968,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1218958548,,,fast_food,20.333147,85.8115319,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1219871298,,,residential,20.2812548,85.8254672,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220561571,,,residential,20.2817596,85.825744,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220561572,,,residential,20.2814128,85.8255687,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567546,,,residential,20.276572,85.82644,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567547,,,residential,20.2767197,85.8267465,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567548,,,residential,20.2768188,85.8265062,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567549,,,residential,20.276831,85.8262475,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567550,,,residential,20.2770758,85.8263119,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567551,,,residential,20.2770512,85.826569,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567552,,,residential,20.2770936,85.8268515,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567553,,,residential,20.277304,85.8263803,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567554,,,residential,20.2775077,85.8269642,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567555,,,residential,20.2775443,85.8264473,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567556,,,residential,20.2781656,85.8268696,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567557,,,residential,20.278345,85.8269169,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567558,,,residential,20.2784269,85.8266682,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567559,,,residential,20.2782038,85.8266187,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220567560,RBI Staff Quarters,,residential,20.2774646,85.8266784,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220573223,,,residential,20.3237714,85.8420399,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220573224,,,residential,20.3239234,85.8424682,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220573225,,,residential,20.3238796,85.8419046,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220573228,,,residential,20.324968,85.8407375,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220580720,,,residential,20.3164568,85.8109783,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220580721,,,residential,20.3167456,85.8125754,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220580722,,,residential,20.3183379,85.8105654,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220580723,,,residential,20.3186598,85.8119383,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220580724,,,residential,20.3187671,85.8133443,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220580725,,,residential,20.3186457,85.814414,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220580726,,,residential,20.3199563,85.8140144,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220580727,,,residential,20.3178344,85.8143245,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220585085,,,residential,20.3275028,85.810378,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1220585086,,,residential,20.32768,85.8089228,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1228357335,,,residential,20.2826589,85.8262481,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1228357336,,,residential,20.2827967,85.826379,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1228357337,,,residential,20.2833185,85.827457,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1228357338,,,residential,20.2843363,85.8257424,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1228357339,,,residential,20.2843662,85.8260686,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1228357340,,,residential,20.2845063,85.8263979,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1228357341,,,residential,20.2846023,85.8260391,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1228357342,,,residential,20.284563,85.8257017,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1229143661,Rajendra Vihaar Appartment,,commercial,20.2562643,85.8239961,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1229684374,,,commercial,20.2744664,85.845049,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1230290458,OPTCL Tech Tower,,commercial,20.2929235,85.8431353,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1231143641,Office of Joint Labour commisionerate,,commercial,20.2749388,85.8423605,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1231152831,,,residential,20.295848,85.8342598,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1231610013,QR.503,,residential,20.3009444,85.8298248,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1232419762,Biju Pattnaik indoor stadium,,commercial,20.2374779,85.8080753,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1235087574,,,commercial,20.310195,85.8742845,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1235087575,,,commercial,20.3099448,85.8743869,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1237478964,Siddhivinayak Enclave,,residential,20.2569422,85.8230829,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1238819758,Galaxy Tower,,residential,20.3506773,85.7688127,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1239277237,,,commercial,20.2978155,85.8325875,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1239858016,,,commercial,20.3115375,85.8169783,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1243365898,,,commercial,20.318921,85.8217262,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1248127711,,,residential,20.2790677,85.7652599,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1265089472,,,residential,20.3286261,85.8158022,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1270822044,,,commercial,20.272004,85.8302458,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302313528,,,residential,20.2492159,85.7708248,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302313529,,,residential,20.2494438,85.7710608,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302313530,,,residential,20.249653,85.7711302,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302313531,,,residential,20.249451,85.7714261,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302313532,,,residential,20.2493664,85.7717258,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302313533,,,residential,20.2488674,85.7708578,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302313534,,,residential,20.2488877,85.7711711,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302313536,,,residential,20.2485796,85.7711744,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302313537,DN Regalia,,shopping_centre,20.2408871,85.7581857,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302319380,,,residential,20.2497035,85.7725501,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302319381,,,residential,20.2496891,85.7728297,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302319382,,,residential,20.2493926,85.7723956,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302319383,,,residential,20.249038,85.7723785,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302319384,,,residential,20.2489893,85.772747,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302320321,Shreekhetra Residency,,residential,20.2490813,85.7712625,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302320322,Shreekhetra Greenwood,,residential,20.2493007,85.7727647,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717957,S,,residential,20.2625331,85.749217,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717958,Trident Galaxy,,residential,20.2621379,85.7499903,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717959,T,,residential,20.2627298,85.7489309,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717960,U,,residential,20.2631508,85.7491042,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717961,E,,residential,20.2626612,85.7497211,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717962,F,,residential,20.2622965,85.7499225,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717963,G,,residential,20.2622262,85.750247,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717964,H,,residential,20.2621408,85.7505714,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717965,A,,residential,20.2616864,85.7496484,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1302717966,B,,residential,20.2615337,85.7499432,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991884,,,residential,20.2614198,85.7504292,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991885,,,residential,20.2620593,85.7508676,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991886,,,residential,20.2618347,85.7515626,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991887,,,residential,20.2616936,85.7518658,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991888,,,residential,20.2634406,85.7526639,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991889,,,residential,20.2634944,85.7523514,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991890,,,residential,20.2626995,85.7524686,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991891,,,residential,20.2615157,85.7522155,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991892,,,residential,20.2627651,85.7521628,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991893,,,residential,20.2629431,85.7518696,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1310991894,,,residential,20.2630024,85.7515495,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1315710134,MULTIDISIPLINARY ART CENTER SITE,,commercial,20.3570921,85.7816609,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1324960226,,,shopping_centre,20.2565604,85.8394321,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327247553,Shree Jagannath Store,,commercial,20.2471591,85.7716381,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327271695,Aroma Residency,,residential,20.2479883,85.7716074,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327271696,,,residential,20.2481697,85.7715951,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327271697,,,commercial,20.2497422,85.7705521,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327271698,,,commercial,20.249993,85.7706923,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327271699,,,commercial,20.2503305,85.7709334,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327271700,,,commercial,20.2499872,85.7711853,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327271701,,,commercial,20.249912,85.7714226,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327271702,,,commercial,20.2500537,85.771622,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327271703,,,commercial,20.2498283,85.7716767,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327571171,Sridurga Patrapada,Sridurga,commercial,20.2440448,85.7727833,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1327794862,Valery Enclave,,residential,20.2472282,85.772077,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328178377,V2,V2,commercial,20.243065,85.7674341,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328178378,Liquid,,commercial,20.242568,85.7646428,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328178379,Deepak Medicine,,commercial,20.2425407,85.7644505,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328178380,Bazaar Kolkata,,commercial,20.2424745,85.7639947,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328348782,Tanishq,Tanishq,commercial,20.2425197,85.7642714,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356288,Cafe Coffee Day,Cafe Coffee Day,cafe,20.2409731,85.7585745,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356292,KFC,KFC,fast_food,20.2407631,85.757565,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356293,Pizza Hut,Pizza Hut,restaurant,20.2407029,85.7575727,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356294,Vaango!,Vaango!,restaurant,20.2407143,85.7576277,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356295,Wow! Momo,Wow! Momo,fast_food,20.2407218,85.7576714,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356296,Subway,Subway,fast_food,20.240729,85.7577126,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356297,Asia Seven,,restaurant,20.2407375,85.7577547,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356298,Punjab Grill,Punjab Grill,restaurant,20.2407456,85.7577955,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356299,Domino's,Domino's,fast_food,20.2407527,85.7578387,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328356300,Burger King,Burger King,fast_food,20.2407626,85.7578847,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328372762,,,shopping_centre,20.2553158,85.7589848,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328840424,Bhaiji Hotel,,shopping_centre,20.2424843,85.7638394,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328840425,Bhaiji Tiffin Center,,restaurant,20.2426261,85.7637498,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1328993197,Bharati Tower,,commercial,20.2560988,85.8242829,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329408314,Trupti Kia,Kia,commercial,20.2435421,85.7685039,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329418159,,,residential,20.2487541,85.7717018,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329418160,,,residential,20.2488708,85.7717455,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329418161,Prusty's Food Haven,,restaurant,20.2485909,85.7720363,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329549923,Behera's Variety Store,,commercial,20.2485415,85.7720363,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329549924,,,shopping_centre,20.2479718,85.7720498,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329549931,,,shopping_centre,20.2484305,85.7724534,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329549934,Shreekhetra Greenpark Sales Office,,commercial,20.2482846,85.7716233,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329831328,Oro Heights,,residential,20.2434509,85.7697168,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1329831329,Vishal Mega Mart,Vishal Mega Mart,commercial,20.243894,85.7704717,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196064,,,residential,20.2805206,85.8272435,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196065,,,residential,20.2806188,85.8270348,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196066,,,residential,20.2807471,85.8272744,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196070,Siddhi Gyanesh Enclave,,residential,20.2462207,85.7724883,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196077,Sonu Commercial Pvt. Lmt.,,commercial,20.2449466,85.7726387,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196078,The Food Culture,,restaurant,20.2448605,85.7725784,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196079,Hotel Blue Heaven,,restaurant,20.2448048,85.772768,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196081,,,residential,20.2634149,85.7543727,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196082,,,residential,20.2625113,85.7571248,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196083,Tata Ariana,,residential,20.262915,85.7561648,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330196084,Coffee and Life,,cafe,20.2691842,85.759187,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1330631367,K7 BDA Market Complex,,shopping_centre,20.2705087,85.7632058,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1334239899,Keeva Restaurant and Banquets,,restaurant,20.2597556,85.7877654,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1334239906,Narula's Bakery,,restaurant,20.2643599,85.8390337,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1334239926,Domino's,Domino's,fast_food,20.2560953,85.7866271,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1334239929,Domino's,Domino's,fast_food,20.2692968,85.815928,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1335037106,Cafe Coffee Day,Cafe Coffee Day,cafe,20.3076948,85.8208271,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1335037107,Biggies' Burgers,,fast_food,20.3075867,85.8208799,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1335037110,Pizza Hut,Pizza Hut,restaurant,20.3073223,85.8210123,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1335037111,Spicy South,,restaurant,20.3071568,85.8210931,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1351184062,Royal Arcade,,commercial,20.3747801,85.8308771,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1355612595,Acrux Acropolis - Block E,,residential,20.2961676,85.7380356,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1368068509,Mainland China,,restaurant,20.2922818,85.8188001,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1376418836,78 Dreams,,residential,20.2717537,85.7745677,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1376986646,Ann's Cafe and Restaurant,,cafe,20.2566699,85.7871469,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1377168355,Kanchan Hotel,,restaurant,20.2571506,85.8229159,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1377168357,Royal Residency,,residential,20.2559967,85.8262317,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1377168365,Parijat Enclave,,shopping_centre,20.2346902,85.841652,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1377168366,Domino's,Domino's,fast_food,20.2347378,85.841414,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384085298,Acrux Acropolis - Block E,,residential,20.2962645,85.7374871,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384085299,Acrux Acropolis - Block E,,residential,20.2963483,85.7369388,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384085300,Acrux Acropolis - Block E,,residential,20.2953571,85.7358789,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384085301,Acrux Acropolis - Block E,,residential,20.2954149,85.7353304,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384088171,,,residential,20.3751975,85.8237185,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384088172,,,residential,20.3751653,85.8237956,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384088173,,,residential,20.3751111,85.8239289,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384088174,,,residential,20.3750786,85.8240082,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384088175,,,residential,20.3750468,85.8240883,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384088176,,,residential,20.3750093,85.8241699,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384088177,,,residential,20.3749754,85.8242477,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384088178,,,residential,20.3749421,85.8243315,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1384088179,,,residential,20.3749044,85.8244106,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1415871974,KIIT Campus 3,,university,20.3529877,85.8170965,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1428305062,Munna medicine store,,hospital,20.239965,85.8332946,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1491873783,Chilika development authority,,commercial,20.2381332,85.8184925,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1491874841,SBI pokhariput,,commercial,20.2372881,85.8095967,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1491875693,Airport residential quaters,,residential,20.2519021,85.8231329,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1491876884,Motor armor depot,,commercial,20.2854817,85.8274955,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1491882173,BJP office,,commercial,20.2762453,85.8427627,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1491884040,Congress bhawan,,commercial,20.2682442,85.8401315,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1523890272,Krishna Enclave,,residential,20.2483603,85.8440667,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1530798987,,,residential,20.24675,85.7564766,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1530798988,One Bake Shop,,cafe,20.246763,85.7565046,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1530798989,Cheesecake Bakers,,cafe,20.2408672,85.7577578,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1531408317,Tandooriwala,,restaurant,20.3428941,85.8198041,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1546698337,Millet Shakti Cafe,,restaurant,20.2659506,85.7581256,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30
+osm_way_1546698339,Koraput Coffee,,cafe,20.2659817,85.758001,openstreetmap,2026-11-19,ODbL-1.0 (c) OpenStreetMap contributors,30

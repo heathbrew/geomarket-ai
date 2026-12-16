@@ -1,0 +1,3 @@
+# Python requirements for GeoMarket AI (used by 1.start.bat / 1.start.sh).
+# The real dataset is committed in GeoMarket-AI/data, so nothing else is needed to run.
+-r GeoMarket-AI/requirements.txt

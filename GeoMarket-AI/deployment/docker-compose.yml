@@ -1,0 +1,55 @@
+# docker compose -f deployment/docker-compose.yml up --build
+# Build the God's Eye View fork first:  (cd ../gods-eye-view && VITE_GEOMARKET_API_URL=/ npm run build)
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: geomarket
+      POSTGRES_USER: geomarket
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ../database/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U geomarket"]
+      interval: 10s
+      retries: 5
+
+  api:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    environment:
+      DATABASE_URL: postgresql://geomarket:${POSTGRES_PASSWORD}@db:5432/geomarket
+      GEOMARKET_BOOT_SOURCE: ${GEOMARKET_BOOT_SOURCE:-synthetic}
+      GEOMARKET_USE_TRANSFORMERS: "0"
+    volumes:
+      - gm_data:/app/data
+      - ../artifacts:/app/artifacts:ro   # trained model weights live outside the image
+    depends_on:
+      db:
+        condition: service_healthy
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.12.1
+    command: mlflow server --host 0.0.0.0 --port 5000 --backend-store-uri sqlite:////mlruns/mlflow.db --default-artifact-root /mlruns
+    volumes:
+      - mlruns:/mlruns
+    profiles: ["tracking"]   # training-side only; not part of the inference stack
+
+  nginx:
+    image: nginx:1.27-alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ../../gods-eye-view/dist:/usr/share/nginx/html:ro
+      - ./certs:/etc/nginx/certs:ro      # fullchain.pem + privkey.pem for HTTPS
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  gm_data:
+  mlruns:
