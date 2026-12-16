@@ -16,3 +16,6 @@ gods-eye-view/dist/
 artifacts/
 # Note: the real dataset in GeoMarket-AI/data IS committed on purpose.
 _site/
+
+# presentation build
+presentation/node_modules/
