@@ -143,7 +143,10 @@ assert M["selected_model"] == "logistic regression" and M["selected_params"] == 
 para("GeoMarket AI: Spatially Validated Site-Suitability Modelling and Competitor Clustering for Quick Service "
      "Restaurants in Bhubaneswar", bold=True, size=16, align="c", counted=False, after=4)
 para("Research paper · Pilot study: Bhubaneswar, Odisha, India", italic=True, align="c", counted=False)
-para("Ayushman Pranav\n[Department, Institution, City, Country]", align="c", counted=False)
+para("Ayushman Pranav¹ (ORCID iD: 0009-0002-7907-0724)", bold=True, align="c", counted=False, after=2)
+para("¹ Post Graduate Diploma in Management (PGDM), International Management Institute (IMI) Bhubaneswar, "
+     "Bhubaneswar, Odisha, India", align="c", size=10, counted=False, after=2)
+para("Email: theayushmanpranav@gmail.com", align="c", size=10, counted=False)
 para("Code, data, saved models and notebook: github.com/heathbrew/geomarket-ai · Live site: "
      "heathbrew.github.io/geomarket-ai. Results describe the prototype as of December 2026; none is a validated "
      "forecast of outlet sales.", italic=True, size=9.5, align="c", counted=False)

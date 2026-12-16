@@ -130,8 +130,11 @@ def figure(path, width_cm, caption):
 para("GeoMarket AI: Geospatial Machine Learning for Competitor Intelligence and Market Opportunity "
      "Detection in Quick Service Restaurants", bold=True, size=16, align="c", counted=False, after=4)
 para("Term paper · Pilot study: Bhubaneswar, Odisha, India", italic=True, align="c", counted=False)
-para("Ayushman Pranav\n[Department, Institution, City, Country]", align="c", counted=False)
-para("Software, dataset and scripts: github.com/heathbrew/geomarket-ai (private repository). Figures describe the "
+para("Ayushman Pranav¹ (ORCID iD: 0009-0002-7907-0724)", bold=True, align="c", counted=False, after=2)
+para("¹ Post Graduate Diploma in Management (PGDM), International Management Institute (IMI) Bhubaneswar, "
+     "Bhubaneswar, Odisha, India", align="c", size=10, counted=False, after=2)
+para("Email: theayushmanpranav@gmail.com", align="c", size=10, counted=False)
+para("Software, dataset and scripts: github.com/heathbrew/geomarket-ai (public repository). Figures describe the "
      "prototype as of December 2026; none is a validated forecast of outlet performance.",
      italic=True, size=9.5, align="c", counted=False)
 
