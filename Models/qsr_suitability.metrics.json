@@ -1,5 +1,5 @@
 {
- "created": "2026-12-16T17:35:09+00:00",
+ "created": "2026-12-16T18:05:33+00:00",
  "dataset": {
   "source": "osm+overture",
   "cells": 1558,
@@ -143,6 +143,24 @@
   "roc_auc 95% CI": "0.85-0.97"
  },
  "onnx_parity_max_abs_diff": 1.1360601115395497e-07,
+ "validation_design_check": {
+  "logistic regression": {
+   "spatial_roc_auc": 0.8955,
+   "random_roc_auc": 0.9044,
+   "optimism_roc_auc": 0.0089,
+   "spatial_pr_auc": 0.3385,
+   "random_pr_auc": 0.372,
+   "optimism_pr_auc": 0.0335
+  },
+  "random forest": {
+   "spatial_roc_auc": 0.8856,
+   "random_roc_auc": 0.9015,
+   "optimism_roc_auc": 0.0159,
+   "spatial_pr_auc": 0.3431,
+   "random_pr_auc": 0.3917,
+   "optimism_pr_auc": 0.0487
+  }
+ },
  "vs_demand_index": {
   "delta_roc_auc": 0.0151,
   "delta_roc_auc_ci95": [

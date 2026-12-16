@@ -158,8 +158,9 @@ body("Choosing where to open a restaurant outlet is costly to reverse, yet the e
      "cells of a city, clusters competitors, and learns a site-suitability model that is deployed as a server-free web "
      "application. The data merge OpenStreetMap, Overture Maps places, WorldPop and ESA WorldCover for Bhubaneswar, India, "
      "giving 2,223 places, 1,558 cells and 149 quick service restaurant (QSR) competitors in 79 cells. The method combines "
-     "place merging, density clustering, a transparent weighted index, and a logistic regression trained to predict where "
-     "outlets exist, validated with 3 km spatial blocks and executed in the browser through ONNX. On held-out blocks the "
+     "place merging, density clustering, a transparent weighted index, and a logistic regression that predicts whether a cell "
+     "hosts an outlet from seven demand-side variables, validated with 3 km spatial blocks and executed in the browser "
+     "through ONNX. On held-out blocks the "
      "model reaches a ROC-AUC of 0.913 (95% CI 0.85 to 0.97) and finds 71% of outlet-hosting cells in its top decile, "
      "and merging Overture places raised the competitors found from 35 to 149. However, the model is not distinguishable "
      "from a hand-weighted demand index (ROC-AUC 0.898; paired difference +0.015, 95% CI -0.001 to +0.032). Thus open data "
@@ -271,8 +272,34 @@ body("Step 4: population was sampled at each cell centre and divided by pixel ar
      "was used once. The remaining 1,228 cells with 62 positives were used for tuning with five-fold spatial "
      "cross-validation. Step 7: standardisation was fitted inside each training fold only, to avoid information leaking "
      "from validation cells.")
-h2("3.4  Models and algorithms")
-body("Distances use the haversine formula. Competitor clustering applies DBSCAN [9], which declares a competitor a core "
+h2("3.4  Variables, models and algorithms")
+body("The suitability model has one dependent variable and seven independent variables, defined in Table 2. The dependent "
+     "variable y equals 1 when a 500 m cell contains at least one QSR competitor and 0 otherwise, and it is derived from the "
+     "merged place data. The independent variables are demand-side descriptors of the cell only. Variables that describe "
+     "competition, such as competitor count, competitor density and nearby competitors, are excluded from the inputs "
+     "because they define y, and so are restaurant counts and the hand-weighted scores.")
+table("Table 2. Variables of the site-suitability model.", ["Role", "Variable", "Definition", "Source"], [
+    ["Dependent y", "outlet presence", "1 if the cell contains at least one QSR competitor (fast-food outlet or known quick-service brand), otherwise 0", "OpenStreetMap + Overture places"],
+    ["Independent x1", "population density", "People per km² at the cell centre", "WorldPop 2020"],
+    ["Independent x2", "commercial density", "Commercial and shopping places per km²", "OpenStreetMap + Overture"],
+    ["Independent x3", "residential density", "Residential places per km²", "OpenStreetMap"],
+    ["Independent x4", "road density", "Kilometres of road per km²", "OpenStreetMap"],
+    ["Independent x5", "colleges and universities", "Number of colleges and universities in the cell", "OpenStreetMap + Overture"],
+    ["Independent x6", "built-up share", "Fraction of the cell classed as built-up land", "ESA WorldCover 10 m"],
+    ["Independent x7", "log population density", "log(1 + x1), which reduces the skew of x1", "Derived from x1"],
+], widths=[2.6, 3.4, 7.0, 3.6], size=8.5)
+body("In plain terms, the model does the following. For every cell it takes the seven independent variables, rescales each "
+     "to zero mean and unit variance using the training data only, multiplies them by learned weights, adds an intercept, "
+     "and passes the sum through the logistic function to obtain a probability between 0 and 1 that y equals 1. It therefore "
+     "learns how much more likely a cell is to host a QSR outlet as built-up land, road density, population and similar "
+     "demand indicators rise. The probability is then computed for every cell, including cells without an outlet, and is "
+     "read as a site suitability: a cell with high suitability and no outlet is a candidate gap for field checking. The "
+     "model uses no information about competitors, customers or sales.")
+body("The other methods use different variables. DBSCAN and HDBSCAN use only the latitude and longitude of the competitors. "
+     "K-Means uses five cell features: population, commercial, competitor, road and residential densities. The weighted "
+     "opportunity index combines eight features with fixed weights and, unlike the model, includes competitor density with "
+     "a negative sign. Distances use the haversine formula. Competitor clustering applies DBSCAN [9], which declares a "
+     "competitor a core "
      "point when at least m outlets, itself included, lie within radius ε:")
 equation("N_ε(p) = { q : d(p, q) ≤ ε },   p is core if |N_ε(p)| ≥ m", 1)
 body("where d denotes great-circle distance, ε = 300 m and m = 3. HDBSCAN [10] is run as a check that removes the fixed "
@@ -290,14 +317,14 @@ body("The site-suitability model estimates the probability that a cell hosts a Q
      "regularised logistic regression [14] on seven standardised inputs: population density, commercial density, "
      "residential density, road density, colleges and universities, built-up share, and log population density:")
 equation("P(y = 1 | z) = 1 / ( 1 + exp( −(w·z + b) ) )", 4)
-body("where z denotes the standardised feature vector, w the weights and b the intercept; the regularisation strength C "
-     "controls how strongly w is shrunk. Three further families were tuned for comparison: random forest [15], gradient "
-     "boosting [16] and XGBoost [11], each over a small grid (see Table 2). Model selection followed a rule fixed in advance: "
+body("where y denotes the dependent variable, z the vector of the seven standardised independent variables, w the learned "
+     "weights and b the intercept; the regularisation strength C controls how strongly w is shrunk. Three further families were tuned for comparison: random forest [15], gradient "
+     "boosting [16] and XGBoost [11], each over a small grid (see Table 3). Model selection followed a rule fixed in advance: "
      "the simplest family whose mean cross-validated ROC-AUC lies within 0.01 of the best is chosen, in the order logistic "
      "regression, random forest, gradient boosting, XGBoost. The selected model was refitted on all cells and exported to "
      "ONNX [17], which is executed in the browser by ONNX Runtime Web [18].")
 h2("3.5  Experimental setup")
-table("Table 2. Experimental setup.", ["Item", "Setting"], [
+table("Table 3. Experimental setup.", ["Item", "Setting"], [
     ["Hardware and software", "Windows 11 laptop, CPU only; Python 3.13; scikit-learn 1.7.1; XGBoost 3.0.4; ONNX Runtime 1.20.1"],
     ["Validation", "Blocks of 6 by 6 cells; 20% of blocks held out; 5-fold grouped cross-validation on the rest; seed 42"],
     ["Logistic regression", "L2 penalty; C in {0.01, 0.1, 1, 10}; standardised inputs"],
@@ -323,8 +350,8 @@ h1("4  Results and Analysis")
 h2("4.1  Setup")
 body("The pipeline was run on real data collected in November and December 2026, with all stochastic steps seeded at 42. "
      "The 49 spatial blocks were split into 10 test blocks and 39 training blocks. Tuning used only training blocks, and the "
-     "test blocks were scored once after selection. Table 3 lists the data produced by merging the sources.")
-table("Table 3. Real data after merging.", ["Item", "Value"], [
+     "test blocks were scored once after selection. Table 4 lists the data produced by merging the sources.")
+table("Table 4. Real data after merging.", ["Item", "Value"], [
     ["OpenStreetMap places / Overture places usable", "539 / 1,781"],
     ["Duplicates removed / places added from Overture", "97 / 1,684"],
     ["Places after merging (share with a name)", "2,223 (92.6%)"],
@@ -333,7 +360,7 @@ table("Table 3. Real data after merging.", ["Item", "Value"], [
     ["Built-up land in the study box", "21.3%"],
 ], widths=[10.6, 6.0])
 h2("4.2  Main results")
-body(f"Table 4 compares the four tuned families. Logistic regression with C = 0.01 had the best mean cross-validated "
+body(f"Table 5 compares the four tuned families. Logistic regression with C = 0.01 had the best mean cross-validated "
      f"ROC-AUC ({f3(cvt['logistic regression']['cv_roc_auc'])}), so it was selected by the rule. On held-out blocks it "
      f"reached a ROC-AUC of {f3(sel['roc_auc'])} (95% CI {sel['roc_auc 95% CI'].replace('-', ' to ')}), a PR-AUC of "
      f"{f3(sel['pr_auc'])} against a test prevalence of 0.052, and found {f2(sel['recall_at_10pct'])} of outlet-hosting cells "
@@ -343,7 +370,7 @@ for fam in ["logistic regression", "random forest", "gradient boosting", "xgboos
     t, c = test[fam], cvt[fam]
     rows4.append([fam, f"{f3(c['cv_roc_auc'])} ({f3(c['cv_auc_sd'])})", f"{f3(t['roc_auc'])} ({t['roc_auc 95% CI']})",
                   f3(t["pr_auc"]), f2(t["recall_at_10pct"]), f3(t["brier"])])
-table("Table 4. Tuned candidates: cross-validation and held-out test.",
+table("Table 5. Tuned candidates: cross-validation and held-out test.",
       ["Model", "CV ROC-AUC (sd)", "Test ROC-AUC (95% CI)", "Test PR-AUC", "Recall@10%", "Brier"], rows4,
       widths=[3.6, 2.9, 3.6, 2.2, 2.2, 2.0], size=8.5)
 body("The four families are not clearly different: their test intervals overlap almost completely, and the "
@@ -353,7 +380,7 @@ body("The four families are not clearly different: their test intervals overlap 
 figure(REPO / "Models" / "figures" / "evaluation.png", 16.4,
        "Fig. 2. Held-out spatial test: ROC and precision-recall curves for the selected model and baselines, and calibration by quintile.")
 h2("4.3  Baseline comparison")
-body("Table 5 compares the selected model with five baselines on the same held-out blocks. The population-only and built-up-only "
+body("Table 6 compares the selected model with five baselines on the same held-out blocks. The population-only and built-up-only "
      "rankings need no training, and the demand index is the project's hand-weighted combination of demand features. The "
      "opportunity score additionally subtracts competitor density, so it is expected to rank outlet locations poorly.")
 order = ["random (prevalence)", "population density only", "built-up share only", "hand-weighted demand index",
@@ -361,7 +388,7 @@ order = ["random (prevalence)", "population density only", "built-up share only"
 rows5 = [[b.replace(" (uses competitors)", "*"), f3(base[b]["roc_auc"]), base[b]["roc_auc 95% CI"], f3(base[b]["pr_auc"]),
           f2(base[b]["recall_at_10pct"])] for b in order]
 rows5.append(["selected model (logistic regression)", f3(sel["roc_auc"]), sel["roc_auc 95% CI"], f3(sel["pr_auc"]), f2(sel["recall_at_10pct"])])
-table("Table 5. Baselines on held-out spatial blocks (* uses competitor density).",
+table("Table 6. Baselines on held-out spatial blocks (* uses competitor density).",
       ["Ranking", "ROC-AUC", "95% CI", "PR-AUC", "Recall@10%"], rows5, widths=[7.2, 2.3, 2.3, 2.3, 2.5], size=9)
 body(f"The largest gap lies between the model and the hand-weighted opportunity score (ROC-AUC {f3(sel['roc_auc'])} against "
      f"{f3(base['hand-weighted opportunity score (uses competitors)']['roc_auc'])}), because the score treats existing outlets "
@@ -370,12 +397,12 @@ body(f"The largest gap lies between the model and the hand-weighted opportunity 
      f"and {vd['delta_pr_auc']:+.3f} PR-AUC (95% CI {vd['delta_pr_auc_ci95'][0]:+.3f} to {vd['delta_pr_auc_ci95'][1]:+.3f}); "
      f"both intervals include zero, so learning the weights adds no demonstrated ranking power.")
 h2("4.4  Ablation: effect of the additional place source")
-body("To measure what the second source adds, the pipeline was run on OpenStreetMap alone and on the merged set. Table 6 "
+body("To measure what the second source adds, the pipeline was run on OpenStreetMap alone and on the merged set. Table 7 "
      "shows that merging raised places from 539 to 2,223 and competitors from 35 to 149. Cells containing a competitor rose "
      "from 23 to 79, and DBSCAN clusters from 5 to 17, whereas cluster quality was essentially unchanged. Consequently, "
      "the target used for the suitability model, outlet presence, exists for 79 cells and not for 23; with 23 positive "
      "cells a spatially validated model would have been hardly feasible.")
-table("Table 6. Coverage ablation.", ["Measure", "OpenStreetMap only", "OpenStreetMap + Overture"], [
+table("Table 7. Coverage ablation.", ["Measure", "OpenStreetMap only", "OpenStreetMap + Overture"], [
     ["Places / restaurants", "539 / 66", "2,223 / 738"],
     ["Competitors / cells containing a competitor", "35 / 23", "149 / 79"],
     ["DBSCAN clusters (ε = 300 m)", "5 (18 of 35 outlets)", "17 (86 of 149 outlets)"],
@@ -383,13 +410,13 @@ table("Table 6. Coverage ablation.", ["Measure", "OpenStreetMap only", "OpenStre
     ["Adjusted Rand index, k = 4", "0.97", "0.98"],
 ], widths=[6.8, 4.6, 5.2], size=9)
 h2("4.5  Interpretation")
-body("The model learned a simple pattern. Table 7 shows the standardised coefficients and the permutation importance on "
+body("The model learned a simple pattern. Table 8 shows the standardised coefficients and the permutation importance on "
      "held-out blocks. Built-up share, road density and the number of colleges contribute most, whereas residential "
      "density adds almost nothing, which explains why a built-up-only ranking already reaches 0.885.")
 imp = {r["feature"]: r for r in M["permutation_importance"]}
 coef = {"builtup_share": 0.277, "road_density": 0.251, "education_count": 0.226, "log_population_density": 0.205,
         "population_density": 0.151, "commercial_density": 0.131, "residential_density": 0.005}
-table("Table 7. Selected model: coefficients and permutation importance.",
+table("Table 8. Selected model: coefficients and permutation importance.",
       ["Feature", "Standardised coefficient", "ROC-AUC drop when shuffled (sd)"],
       [[k, f"{v:.3f}", f"{imp[k]['auc_drop']:.3f} ({imp[k]['sd']:.3f})"] for k, v in coef.items()],
       widths=[5.4, 5.0, 6.2], size=9)
@@ -398,6 +425,35 @@ body("These results support the contributions. The model is accurate at ranking 
      "better ranking. In the browser, the same model scores all 1,558 cells in about five milliseconds, and its output "
      "agrees with the Python reference to 7.6e-7. Because the target is outlet presence and not sales, a cell with high "
      "suitability and no outlet is a candidate gap for field checking, not a forecast of success.")
+
+h2("4.6  Comparison with prior studies")
+V = M["validation_design_check"]
+lr, rf = V["logistic regression"], V["random forest"]
+body("To place the results in context, Table 9 compares this study with two published site-selection studies whose designs could "
+     "be examined: Zhao et al. [28], who predicted coffee-shop presence in Beijing, and Karamshuk et al. [29], who ranked "
+     "areas for chain stores in New York. The comparison concerns design and reporting only, because the studies differ in "
+     "city, target and metric, so their reported accuracy values cannot be ranked against the ROC-AUC reported here.")
+table("Table 9. Design and reporting compared with two prior studies.",
+      ["Aspect", "Zhao et al. [28]", "Karamshuk et al. [29]", "This study"], [
+    ["Target", "Cell contains a coffee shop; density regression", "Rank areas by check-in popularity", "Cell contains a QSR outlet"],
+    ["Sample", "5,508 cells; 922 positive", "37,442 venues; 186, 104 and 66 stores per chain", "1,558 cells; 79 positive"],
+    ["Validation", "70%/30% split, 50 runs; spatial handling not stated", "Geographic cross-validation reported; not assessed here", "3 km blocks; 20% held out; 5-fold grouped"],
+    ["Uncertainty", "No intervals in the text reviewed", "No intervals in the text reviewed", "Block-bootstrap 95% intervals; paired difference"],
+    ["Baselines", "Two linear regressions", "Random ranker; single features", "Random, single-feature, hand-weighted index and score"],
+    ["Metrics", "Accuracy, recall, F1, R²", "NDCG, Accuracy@X%", "ROC-AUC, PR-AUC, recall, Brier"],
+    ["Open data and code", "Data statement not applicable; code not stated", "Not stated", "Data, notebook, model and site public"],
+], widths=[2.6, 4.6, 4.6, 4.8], size=8.5)
+body("Three differences follow from the design. First, the test blocks are spatially separate from the training cells, whereas "
+     "the coffee-shop study states a 70% to 30% split without describing how it was drawn or whether it was spatial. Second, every "
+     "comparison here carries a block-bootstrap interval, so the finding that the model matches the demand index is stated with "
+     "its uncertainty. Third, leakage is controlled explicitly by excluding competitor-derived inputs from the model.")
+body(f"However, this study has fewer positive cells (79 against 922) and a single held-out split with 17 positives, so its "
+     f"intervals are wide, and its target is outlet presence and not performance. The effect of the validation design was also "
+     f"measured on the present data. Repeated random stratified cross-validation gave a ROC-AUC of {lr['random_roc_auc']:.3f} for "
+     f"the logistic model against {lr['spatial_roc_auc']:.3f} for spatial blocks, and {rf['random_roc_auc']:.3f} against "
+     f"{rf['spatial_roc_auc']:.3f} for the random forest, an optimism of {lr['optimism_roc_auc']:.3f} to "
+     f"{rf['optimism_roc_auc']:.3f}. Spatial validation therefore makes the estimate defensible here but did not change the "
+     f"conclusion.")
 
 # ======================================================================== 5-7
 h1("5  Conclusion")
@@ -430,8 +486,8 @@ numbered([
     "test whether suitability relates to sales at all.",
     "Repeat the pipeline in further cities with held-out cities as the test set, which would show whether the model "
     "generalises beyond Bhubaneswar.",
-    "Add licensed reviews and fine-tune a language model such as DistilBERT [28], and train an object detector such "
-    "as YOLO [29] on licensed imagery, which would add the customer and infrastructure signals now switched off.",
+    "Add licensed reviews and fine-tune a language model such as DistilBERT [30], and train an object detector on licensed "
+    "imagery, which would add the customer and infrastructure signals now switched off.",
     "Validate over time by testing whether predicted gaps receive new outlets in later releases of the place data.",
 ])
 
@@ -467,8 +523,9 @@ refs = [
     'C. Spearman, "The proof and measurement of association between two things," American Journal of Psychology, vol. 15, no. 1, pp. 72-101, 1904.',
     'B. Efron, "Bootstrap methods: Another look at the jackknife," Annals of Statistics, vol. 7, no. 1, pp. 1-26, 1979.',
     'H. R. Kunsch, "The jackknife and the bootstrap for general stationary observations," Annals of Statistics, vol. 17, no. 3, pp. 1217-1241, 1989.',
+    'J. Zhao, B. Zong and L. Wu, "Site selection prediction for coffee shops based on multi-source space data using machine learning techniques," ISPRS International Journal of Geo-Information, vol. 12, no. 8, Art. no. 329, 2023, doi:10.3390/ijgi12080329.',
+    'D. Karamshuk, A. Noulas, S. Scellato, V. Nicosia and C. Mascolo, "Geo-spotting: Mining online location-based services for optimal retail store placement," in Proc. KDD, 2013, arXiv:1306.1704.',
     'V. Sanh, L. Debut, J. Chaumond and T. Wolf, "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter," arXiv:1910.01108, 2019.',
-    'J. Redmon, S. Divvala, R. Girshick and A. Farhadi, "You only look once: Unified, real-time object detection," in Proc. CVPR, 2016, pp. 779-788.',
 ]
 for i, r in enumerate(refs, 1):
     q = para(f"[{i}] {r}", size=9.5, counted=False, after=2)
@@ -561,6 +618,11 @@ listing("Listing B.6 Reproducibility",
         "Retrain: python Notebook/build_notebook.py   |   Tests: python -m pytest -q GeoMarket-AI; node --test Deployments/tests/core.test.mjs")
 
 out = HERE / "GeoMarket-AI_Research_Paper.docx"
-doc.save(out)
+try:
+    doc.save(out)
+except PermissionError:  # the file is open in Word: never fight the user's editor, save beside it
+    out = HERE / "GeoMarket-AI_Research_Paper_updated.docx"
+    doc.save(out)
+    print("NOTE: the main file is open in Word; saved as", out.name)
 print("saved", out)
 print("body words (Abstract to Future Work, incl. tables, equations, captions):", sum(len(t.split()) for t in BODY))

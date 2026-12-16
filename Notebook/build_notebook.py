@@ -378,6 +378,38 @@ fig, ax = plt.subplots(figsize=(6, 3.2)); ax.barh(imp.feature[::-1], imp.auc_dro
 ax.set_xlabel("ROC-AUC drop when shuffled (held-out blocks)"); plt.tight_layout(); plt.savefig(FIGS / "importance.png", dpi=110); plt.show()
 """)
 
+md("""
+### Does the validation design matter on this dataset?
+
+Many site-selection studies split cells at random. As a check, the two tuned families are scored on **all** cells with
+(a) 5-fold spatial-block cross-validation and (b) repeated random stratified 5-fold cross-validation (10 repeats).
+The gap is the *optimism* a random split would add. It is stored in the metrics file.
+""")
+
+code("""
+from sklearn.model_selection import RepeatedStratifiedKFold
+
+def cv_scores(make, params, splits):
+    aucs, aps = [], []
+    for tr, te in splits:
+        if y.iloc[te].sum() == 0:
+            continue
+        p = make(**params).fit(X.iloc[tr], y.iloc[tr]).predict_proba(X.iloc[te])[:, 1]
+        aucs.append(roc_auc_score(y.iloc[te], p)); aps.append(average_precision_score(y.iloc[te], p))
+    return float(np.mean(aucs)), float(np.mean(aps))
+
+spatial_splits = list(GroupKFold(n_splits=5).split(X, y, groups))
+random_splits = list(RepeatedStratifiedKFold(n_splits=5, n_repeats=10, random_state=1).split(X, y))
+validation_design_check = {}
+for fam in ("logistic regression", "random forest"):
+    mk, _ = GRIDS[fam]; prm = json.loads(best[fam]["params"])
+    sa, sp_ = cv_scores(mk, prm, spatial_splits); ra, rp = cv_scores(mk, prm, random_splits)
+    validation_design_check[fam] = {"spatial_roc_auc": round(sa, 4), "random_roc_auc": round(ra, 4),
+                                    "optimism_roc_auc": round(ra - sa, 4), "spatial_pr_auc": round(sp_, 4),
+                                    "random_pr_auc": round(rp, 4), "optimism_pr_auc": round(rp - sp_, 4)}
+pd.DataFrame(validation_design_check).T
+""")
+
 # ------------------------------------------------------------------------------------------------ 7 final fit + save
 md("""
 ## 7. Final model: refit on all data and save to `Models/`
@@ -462,6 +494,7 @@ metrics_out = {
     "baselines_held_out": json.loads(baseline_table.reset_index().to_json(orient="records")),
     "selected_held_out": {k: (float(v) if not isinstance(v, str) else v) for k, v in selected_row.items()},
     "onnx_parity_max_abs_diff": max_diff,
+    "validation_design_check": validation_design_check,
     "vs_demand_index": {"delta_roc_auc": round(float(diff_auc), 4), "delta_roc_auc_ci95": [round(float(d_lo), 4), round(float(d_hi), 4)],
                         "delta_pr_auc": round(float(diff_ap), 4), "delta_pr_auc_ci95": [round(float(a_lo), 4), round(float(a_hi), 4)]},
     "permutation_importance": json.loads(imp.round(5).to_json(orient="records")),
