@@ -46,18 +46,18 @@ box(xs[2], 10, W, 15, "Computer vision", ["Change detection (done);", "YOLO buil
 
 # Stage 4
 box(xs[3], 38, W, 21, "Weighted index", ["8 features, robust min-max,", "weights sum to 1", "score 0–100, tiers,", "under-served flag,", "per-feature evidence"])
-box(xs[3], 10, W, 24, "XGBoost (planned)", ["Needs a real target:", "outlet revenue / footfall.", "Spatial-block GroupKFold;", "MAE, RMSE, R²"], planned=True)
+box(xs[3], 10, W, 24, "Suitability model", ["Logistic regression, tuned", "with 3 km spatial-block", "validation; exported to ONNX.", "Sales model: needs outcome", "data (not available)"])
 
 # Stage 5
 box(xs[4], 44, 20, 15, "FastAPI backend", ["/api/market: grid,", "clusters, score, report,", "analyst; /api/nlp, /vision"])
 box(xs[4], 27, 20, 15, "God's Eye View layer", ["geomarket-intelligence: scored", "cells, clusters, click-a-cell", "report card on 3D globe"])
-box(xs[4], 10, 20, 15, "Evidence & reports", ["Grounded analyst answers,", "markdown report with caveats,", "synthetic data flagged"])
+box(xs[4], 10, 20, 15, "Static site (Pages)", ["Precomputed JSON + saved", "ONNX model run in the", "browser; no server"])
 
 for i in range(4):
     arrow(xs[i] + W + 0.4, 36, xs[i+1] - 0.4, 36)
 
 ax.text(55, 4.2, "Solid border: implemented and run on the real dataset     Dashed border: written but awaiting data or training",
         ha="center", fontsize=7.4, color=GREY, style="italic")
-ax.text(55, 0.8, "Training (YOLO, DistilBERT, XGBoost) is kept separate from the production inference service.",
+ax.text(55, 0.8, "Training happens in a notebook and the saved models are loaded by the deployed site.",
         ha="center", fontsize=7.4, color=GREY, style="italic")
 plt.savefig("workflow.png", bbox_inches="tight", facecolor="white")
