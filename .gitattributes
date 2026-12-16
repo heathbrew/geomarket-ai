@@ -3,3 +3,7 @@
 *.bat text eol=crlf
 *.tif binary
 *.parquet binary
+*.onnx binary
+*.wasm binary
+*.png binary
+*.ipynb text eol=lf

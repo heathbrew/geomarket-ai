@@ -1,0 +1,101 @@
+{
+ "features": [
+  "population_density",
+  "commercial_density",
+  "competitor_density",
+  "road_density",
+  "residential_density"
+ ],
+ "mean": [
+  3093.961424903723,
+  0.27471116816431324,
+  0.38254172015404364,
+  8.114456961796725,
+  0.5083440308087291
+ ],
+ "scale": [
+  4452.751145095432,
+  1.6640932760331333,
+  2.2311836423631237,
+  7.943154274145203,
+  3.7955950017019036
+ ],
+ "centroids": [
+  [
+   -0.45237411440720326,
+   -0.1339991173841144,
+   -0.15754294300182756,
+   -0.4592394099157306,
+   -0.10485818509194567
+  ],
+  [
+   1.2886213338313004,
+   0.08896920720146885,
+   0.12491347059935193,
+   1.3412450355859078,
+   0.10597154720194717
+  ],
+  [
+   1.9666299080607164,
+   4.442031949148489,
+   5.6550514445697395,
+   1.3663674627401674,
+   0.3929966101553059
+  ],
+  [
+   0.4107165470297312,
+   3.2001143857333005,
+   0.1871017122570027,
+   1.0010956530566721,
+   14.620015029082243
+  ]
+ ],
+ "names": [
+  "Low activity",
+  "Dense, under-served",
+  "Dense & contested",
+  "Commercial core"
+ ],
+ "metrics": {
+  "k": 4,
+  "silhouette": 0.5783093464453721,
+  "davies_bouldin": 0.9676333322297,
+  "inertia": 3447.859825822481,
+  "cells": 1558
+ },
+ "seed": 42,
+ "profile": [
+  {
+   "segment": 0,
+   "population_density": 1079.652,
+   "commercial_density": 0.052,
+   "competitor_density": 0.031,
+   "road_density": 4.467,
+   "residential_density": 0.11
+  },
+  {
+   "segment": 1,
+   "population_density": 8831.872,
+   "commercial_density": 0.423,
+   "competitor_density": 0.661,
+   "road_density": 18.768,
+   "residential_density": 0.911
+  },
+  {
+   "segment": 2,
+   "population_density": 11850.875,
+   "commercial_density": 7.667,
+   "competitor_density": 13.0,
+   "road_density": 18.968,
+   "residential_density": 2.0
+  },
+  {
+   "segment": 3,
+   "population_density": 4922.78,
+   "commercial_density": 5.6,
+   "competitor_density": 0.8,
+   "road_density": 16.066,
+   "residential_density": 56.0
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "model_file": "qsr_suitability.onnx",
+ "input_name": "input",
+ "output_name": "probabilities",
+ "positive_class_index": 1,
+ "features": [
+  {
+   "name": "population_density",
+   "source": "cells.population_density"
+  },
+  {
+   "name": "commercial_density",
+   "source": "cells.commercial_density"
+  },
+  {
+   "name": "residential_density",
+   "source": "cells.residential_density"
+  },
+  {
+   "name": "road_density",
+   "source": "cells.road_density"
+  },
+  {
+   "name": "education_count",
+   "source": "cells.education_count"
+  },
+  {
+   "name": "builtup_share",
+   "source": "cells.builtup_share"
+  },
+  {
+   "name": "log_population_density",
+   "transform": "log1p(population_density)"
+  }
+ ],
+ "target": "grid cell contains at least one QSR competitor (competitor_count > 0)",
+ "meaning": "site suitability probability: similarity of a cell to cells that already host a QSR outlet. NOT sales."
+}

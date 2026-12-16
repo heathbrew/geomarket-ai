@@ -6,10 +6,17 @@ with two commands.
 
 | Folder | What it is |
 |---|---|
-| `GeoMarket-AI/` | Python backend (FastAPI): data pipeline, clustering, scoring, NLP/vision modules, five-screen web app, tests |
+| `Notebook/ModelTraining.ipynb` | imports the downloaded dataset, trains and evaluates the models, saves them to `Models/` (committed with outputs) |
+| `Models/` | the saved models (`qsr_suitability.onnx`, `kmeans_segments.json`), metrics, model card and figures |
+| `Deployments/` | **static website** (HTML/CSS/JS, no server) that loads `Models/` and runs them in the browser; deployed with GitHub Pages |
+| `GeoMarket-AI/` | Python backend (FastAPI): data pipeline, scoring, NLP/vision modules, five-screen web app, tests, **the real dataset in `data/`** |
 | `gods-eye-view/` | Fork of the open-source [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) 3D globe with the added `geomarket-intelligence` layer (MIT, see its `LICENSE`) |
-| `GeoMarket-AI/data/` | Real data used by the app: `raw/` (downloads) and `processed/` (grid, POIs, roads) |
 | `paper/` | Term paper (research-paper format) |
+
+Two ways to run it:
+
+1. **Full local stack** (globe + API): `1.start` then `2.run`, below.
+2. **Static site** (no server, what GitHub Pages serves): `3.preview-site.bat` / `./3.preview-site.sh`.
 
 ## Quick start
 
@@ -26,6 +33,14 @@ After step 2:
 - API docs: http://127.0.0.1:8000/docs
 
 The globe's first load needs internet (satellite basemap tiles); the web app map uses OpenStreetMap tiles.
+
+## Model training and the static site
+
+`Notebook/ModelTraining.ipynb` trains a **site-suitability model**: where QSR outlets already are in Bhubaneswar, from
+demand-side features, validated with spatial blocks and compared with simple baselines (selected model: logistic
+regression, held-out ROC-AUC 0.913, 95% CI 0.85-0.97, not distinguishable from the hand-weighted demand index).
+It is not a sales model. See `Models/MODEL_CARD.md`. The site in `Deployments/` runs the saved ONNX model in the browser.
+GitHub Pages publishing is defined in `.github/workflows/pages.yml` and needs a public repository on the free plan.
 
 ## Real data only
 
@@ -57,7 +72,7 @@ subject to ODbL share-alike. Rebuild from raw sources with `requirements-data.tx
 ## Tests
 
 ```
-.venv\Scripts\python -m pytest -q GeoMarket-AI          # Windows   (57 tests)
+.venv\Scripts\python -m pytest -q GeoMarket-AI          # Windows   (63 tests)
 .venv/bin/python -m pytest -q GeoMarket-AI              # macOS / Linux
 ```
 

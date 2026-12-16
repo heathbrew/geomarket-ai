@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoMarket AI</title>
+<meta name="description" content="Competitor intelligence and market-opportunity screening for quick service restaurants in Bhubaneswar, running entirely in your browser.">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>GeoMarket AI</h1>
+  <span class="sub">Competitor intelligence and market-opportunity screening · QSR · Bhubaneswar</span>
+</header>
+<nav role="tablist" id="tabs">
+  <button role="tab" data-s="overview" aria-selected="true">Overview</button>
+  <button role="tab" data-s="opportunity" aria-selected="false">Opportunity map</button>
+  <button role="tab" data-s="competitors" aria-selected="false">Competitors</button>
+  <button role="tab" data-s="whatif" aria-selected="false">What-if (model)</button>
+  <button role="tab" data-s="analyst" aria-selected="false">Analyst</button>
+  <button role="tab" data-s="tools" aria-selected="false">Text &amp; imagery</button>
+  <button role="tab" data-s="models" aria-selected="false">Models</button>
+  <button role="tab" data-s="about" aria-selected="false">About &amp; data</button>
+</nav>
+<div id="banner" class="banner">Loading data…</div>
+
+<main>
+<section class="screen on" id="overview">
+  <div class="grid2">
+    <div class="card"><h2>Dataset</h2><dl class="kv" id="ov-data"></dl></div>
+    <div class="card"><h2>Trained model</h2><dl class="kv" id="ov-model"></dl>
+      <p class="muted" id="ov-model-note"></p></div>
+  </div>
+  <div class="card"><h2>What this site is</h2>
+    <p>A static, server-free version of GeoMarket AI. Every number is computed in your browser from precomputed files in <code>data/</code> and from models saved by the training notebook in <code>Models/</code>. The site cannot show anything that is not in those files.</p>
+    <p class="muted">Scores are a hand-weighted index and the model predicts where QSR outlets already are, not sales. Place records are third-party and not field-verified. See the Models and About tabs for limits.</p></div>
+</section>
+
+<section class="screen" id="opportunity">
+  <div class="grid2">
+    <div class="card"><h2>Opportunity map</h2>
+      <div class="row"><label for="layer" class="inline">Colour by</label>
+        <select id="layer">
+          <option value="score">Opportunity score (tier)</option>
+          <option value="suitability">Model: site suitability</option>
+          <option value="gap">Model: suitable but no outlet yet</option>
+          <option value="segment">Market segment (K-Means)</option>
+          <option value="builtup">Built-up land share</option>
+        </select>
+        <label class="inline"><input type="checkbox" id="show-comp" checked> competitors</label></div>
+      <div class="map" id="map-opp"></div>
+      <div class="legend" id="legend"></div></div>
+    <div>
+      <div class="card"><h2>Adjust the score weights</h2>
+        <p class="muted">Weights are rescaled to sum to 100% over the features that vary in the data.</p>
+        <div id="weights"></div><button class="chip" id="reset-weights" type="button">Reset to defaults</button>
+        <p class="muted" id="tier-counts"></p></div>
+      <div class="card"><h2>Top cells</h2>
+        <table id="top-table"><thead><tr><th>Cell</th><th>Score</th><th>Tier</th><th>Suitability</th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </div>
+  <div class="card"><h2>Cell report</h2><p class="muted" id="report-hint">Click a cell on the map or a row above.</p>
+    <ul id="report-card" class="plain"></ul><pre id="report" hidden></pre></div>
+</section>
+
+<section class="screen" id="competitors">
+  <div class="grid2">
+    <div class="card"><h2>Competitor clusters (DBSCAN, in your browser)</h2><div class="map" id="map-comp"></div></div>
+    <div>
+      <div class="card"><h2>Clustering</h2>
+        <label for="eps">Radius: <b id="eps-v">300</b> m</label><input type="range" id="eps" min="100" max="1000" step="50" value="300">
+        <label for="minpts">Minimum outlets: <b id="minpts-v">3</b></label><input type="range" id="minpts" min="2" max="8" step="1" value="3">
+        <p class="muted" id="comp-summary"></p>
+        <table id="cluster-table"><thead><tr><th>Cluster</th><th>Outlets</th><th>Radius (m)</th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="whatif">
+  <div class="grid2">
+    <div class="card"><h2>What-if: score a hypothetical site with the saved model</h2>
+      <p class="muted">Set the surroundings of a site. The ONNX model saved by the notebook runs in your browser and returns a suitability probability.</p>
+      <div class="row"><label for="wi-cell" class="inline">Start from cell</label><input type="text" id="wi-cell" placeholder="g017_020" size="10"><button class="chip" id="wi-load" type="button">Load</button></div>
+      <div id="wi-sliders"></div></div>
+    <div class="card"><h2>Result</h2><div id="wi-out" class="big"></div><dl class="kv" id="wi-detail"></dl>
+      <p class="muted">Suitability means "looks like cells that already host a QSR outlet". It is not a sales forecast.</p></div>
+  </div>
+</section>
+
+<section class="screen" id="analyst">
+  <div class="grid2">
+    <div class="card"><h2>Ask the analyst</h2>
+      <p class="muted">Answers come from the precomputed data with the evidence shown. It does not invent conclusions.</p>
+      <div id="suggest"></div>
+      <label for="q">Question</label><textarea id="q" rows="2" placeholder="Which areas have the highest restaurant concentration?"></textarea>
+      <button class="primary" id="ask" type="button">Ask</button><div id="answer"></div></div>
+    <div class="card"><h2>Open data only</h2><p class="muted">Customer-complaint questions need licensed review data, which this project does not include. The analyst says so instead of guessing.</p></div>
+  </div>
+</section>
+
+<section class="screen" id="tools">
+  <div class="grid2">
+    <div class="card"><h2>Review text analysis</h2>
+      <p class="muted">One review per line. Word-list sentiment, six aspects and entity matching run locally; nothing is uploaded.</p>
+      <textarea id="reviews" rows="6">Great value, friendly staff and fast service
+No parking available and too expensive
+The burger was cold and stale near Saheed Nagar
+KFC charged Rs. 450 for a small meal</textarea>
+      <button class="primary" id="analyse" type="button">Analyse</button>
+      <table id="text-table" hidden><thead><tr><th>Review</th><th>Sentiment</th><th>Aspects</th><th>Entities</th></tr></thead><tbody></tbody></table></div>
+    <div class="card"><h2>Change detection (before / after imagery)</h2>
+      <p class="muted">Two aligned images of the same place. Classical differencing in your browser; shadows and season cause false positives. Images never leave your device.</p>
+      <label for="img-before">Before</label><input type="file" id="img-before" accept="image/*">
+      <label for="img-after">After</label><input type="file" id="img-after" accept="image/*">
+      <button class="primary" id="run-change" type="button">Detect changes</button>
+      <div id="change-out"></div><canvas id="change-canvas" hidden></canvas></div>
+  </div>
+</section>
+
+<section class="screen" id="models">
+  <div class="card"><h2>Saved models and how good they are</h2><div id="models-status"></div></div>
+  <div class="grid2">
+    <div class="card"><h2>Held-out spatial test</h2><div id="m-test"></div></div>
+    <div class="card"><h2>Baselines (same blocks)</h2><div id="m-base"></div></div>
+  </div>
+  <div class="card"><h2>Cross-validation of tuned candidates</h2><div id="m-cv"></div></div>
+  <div class="card"><h2>Figures from the notebook</h2><div id="m-figs" class="figs"></div></div>
+  <div class="card"><h2>Model card</h2><pre id="m-card"></pre></div>
+</section>
+
+<section class="screen" id="about">
+  <div class="card"><h2>Data and licences</h2><ul id="attrib"></ul>
+    <p class="muted" id="notes"></p></div>
+  <div class="card"><h2>How to reproduce</h2>
+    <ol>
+      <li><code>Notebook/ModelTraining.ipynb</code> imports the downloaded dataset, trains and evaluates the models and saves them to <code>Models/</code>.</li>
+      <li><code>GeoMarket-AI/scripts/export_static.py</code> writes the precomputed files in <code>Deployments/data/</code> from the real dataset.</li>
+      <li>This site loads both. A GitHub Actions workflow publishes it to GitHub Pages.</li>
+    </ol>
+    <p class="muted">Limitations: outlet records are unverified; no reviews or sales data are included; the score is a hand-weighted index; one city, one point in time.</p></div>
+</section>
+</main>
+<footer id="foot"></footer>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/ort/ort.wasm.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

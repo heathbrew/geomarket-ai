@@ -1,0 +1,116 @@
+{
+ "source": "osm+overture",
+ "synthetic": false,
+ "built_at": "2026-12-16T16:48:24.137614+00:00",
+ "n_cells": 1558,
+ "n_pois": 2223,
+ "n_competitors": 149,
+ "n_reviews": 0,
+ "cell_size_m": 500,
+ "bbox": [
+  20.2,
+  85.73,
+  20.38,
+  85.91
+ ],
+ "features": [
+  {
+   "id": "population_density",
+   "label": "population density",
+   "weight": 0.2,
+   "direction": 1,
+   "active": true
+  },
+  {
+   "id": "commercial_density",
+   "label": "commercial activity",
+   "weight": 0.13,
+   "direction": 1,
+   "active": true
+  },
+  {
+   "id": "residential_density",
+   "label": "residential density",
+   "weight": 0.1,
+   "direction": 1,
+   "active": true
+  },
+  {
+   "id": "education_count",
+   "label": "nearby colleges/universities",
+   "weight": 0.1,
+   "direction": 1,
+   "active": true
+  },
+  {
+   "id": "road_density",
+   "label": "road connectivity",
+   "weight": 0.1,
+   "direction": 1,
+   "active": true
+  },
+  {
+   "id": "builtup_share",
+   "label": "built-up land share",
+   "weight": 0.08,
+   "direction": 1,
+   "active": true
+  },
+  {
+   "id": "infrastructure_growth",
+   "label": "infrastructure growth",
+   "weight": 0.08,
+   "direction": 1,
+   "active": false
+  },
+  {
+   "id": "competitor_density",
+   "label": "competitor density",
+   "weight": 0.15,
+   "direction": -1,
+   "active": true
+  },
+  {
+   "id": "customer_sentiment",
+   "label": "competitor customer sentiment",
+   "weight": 0.06,
+   "direction": -1,
+   "active": false
+  }
+ ],
+ "inactive_features": [
+  "infrastructure_growth",
+  "customer_sentiment"
+ ],
+ "thresholds": {
+  "high": 60.0,
+  "moderate": 40.0
+ },
+ "tier_counts": {
+  "low": 1229,
+  "moderate": 263,
+  "high": 66
+ },
+ "underserved": 83,
+ "overture": {
+  "overture_file": "places_bhubaneswar_2026-11-18.0.parquet",
+  "overture_candidates": 1781,
+  "overture_added": 1684,
+  "overture_duplicates": 97,
+  "overture_added_by_category": {
+   "restaurant": 672,
+   "college": 454,
+   "hospital": 221,
+   "cafe": 196,
+   "fast_food": 111,
+   "shopping_centre": 30
+  }
+ },
+ "attribution": [
+  "\u00a9 OpenStreetMap contributors (ODbL 1.0)",
+  "Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0, Apache-2.0, CC0-1.0 per record)",
+  "WorldPop 2020 (CC BY 4.0)",
+  "ESA WorldCover 2021 v200 (CC BY 4.0)"
+ ],
+ "notes": "Scores are a hand-weighted index, not a prediction of sales. Place records are third-party and not field-verified."
+}

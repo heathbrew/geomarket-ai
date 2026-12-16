@@ -1,0 +1,201 @@
+{
+ "created": "2026-12-16T17:35:09+00:00",
+ "dataset": {
+  "source": "osm+overture",
+  "cells": 1558,
+  "places": 2223,
+  "cells_with_outlet": 79,
+  "prevalence": 0.0507
+ },
+ "validation": {
+  "scheme": "spatial blocks of 6x6 cells (3 km); 20% of blocks held out as test; 5-fold spatial CV on the rest",
+  "train_cells": 1228,
+  "test_cells": 330,
+  "test_positives": 17,
+  "seed": 42
+ },
+ "selected_model": "logistic regression",
+ "selected_params": {
+  "C": 0.01
+ },
+ "selection_rule": "simplest family whose mean CV ROC-AUC is within 0.01 of the best",
+ "cv_table": [
+  {
+   "family": "logistic regression",
+   "params": "{\"C\": 0.01}",
+   "cv_roc_auc": 0.906,
+   "cv_auc_sd": 0.014,
+   "cv_pr_auc": 0.322
+  },
+  {
+   "family": "random forest",
+   "params": "{\"msl\": 10, \"md_\": 6}",
+   "cv_roc_auc": 0.899,
+   "cv_auc_sd": 0.02,
+   "cv_pr_auc": 0.347
+  },
+  {
+   "family": "gradient boosting",
+   "params": "{\"n\": 100, \"d\": 3}",
+   "cv_roc_auc": 0.889,
+   "cv_auc_sd": 0.026,
+   "cv_pr_auc": 0.316
+  },
+  {
+   "family": "xgboost",
+   "params": "{\"n\": 200, \"d\": 2}",
+   "cv_roc_auc": 0.893,
+   "cv_auc_sd": 0.026,
+   "cv_pr_auc": 0.312
+  }
+ ],
+ "held_out_test": [
+  {
+   "model": "logistic regression  <- selected",
+   "roc_auc": 0.913,
+   "pr_auc": 0.426,
+   "recall_at_10pct": 0.706,
+   "lift_at_10pct": 7.059,
+   "brier": 0.04,
+   "log_loss": 0.148,
+   "roc_auc 95% CI": "0.85-0.97"
+  },
+  {
+   "model": "random forest",
+   "roc_auc": 0.918,
+   "pr_auc": 0.435,
+   "recall_at_10pct": 0.706,
+   "lift_at_10pct": 7.059,
+   "brier": 0.039,
+   "log_loss": 0.144,
+   "roc_auc 95% CI": "0.86-0.98"
+  },
+  {
+   "model": "gradient boosting",
+   "roc_auc": 0.899,
+   "pr_auc": 0.324,
+   "recall_at_10pct": 0.529,
+   "lift_at_10pct": 5.294,
+   "brier": 0.043,
+   "log_loss": 0.149,
+   "roc_auc 95% CI": "0.84-0.96"
+  },
+  {
+   "model": "xgboost",
+   "roc_auc": 0.914,
+   "pr_auc": 0.396,
+   "recall_at_10pct": 0.647,
+   "lift_at_10pct": 6.471,
+   "brier": 0.039,
+   "log_loss": 0.14,
+   "roc_auc 95% CI": "0.86-0.97"
+  }
+ ],
+ "baselines_held_out": [
+  {
+   "baseline": "random (prevalence)",
+   "roc_auc": 0.484,
+   "pr_auc": 0.063,
+   "recall_at_10pct": 0.176,
+   "lift_at_10pct": 1.765,
+   "roc_auc 95% CI": "0.30-0.68"
+  },
+  {
+   "baseline": "population density only",
+   "roc_auc": 0.851,
+   "pr_auc": 0.23,
+   "recall_at_10pct": 0.412,
+   "lift_at_10pct": 4.118,
+   "roc_auc 95% CI": "0.76-0.94"
+  },
+  {
+   "baseline": "built-up share only",
+   "roc_auc": 0.885,
+   "pr_auc": 0.276,
+   "recall_at_10pct": 0.471,
+   "lift_at_10pct": 4.706,
+   "roc_auc 95% CI": "0.82-0.95"
+  },
+  {
+   "baseline": "hand-weighted demand index",
+   "roc_auc": 0.898,
+   "pr_auc": 0.405,
+   "recall_at_10pct": 0.647,
+   "lift_at_10pct": 6.471,
+   "roc_auc 95% CI": "0.83-0.97"
+  },
+  {
+   "baseline": "hand-weighted opportunity score (uses competitors)",
+   "roc_auc": 0.671,
+   "pr_auc": 0.082,
+   "recall_at_10pct": 0.0,
+   "lift_at_10pct": 0.0,
+   "roc_auc 95% CI": "0.51-0.84"
+  }
+ ],
+ "selected_held_out": {
+  "roc_auc": 0.913,
+  "pr_auc": 0.426,
+  "recall_at_10pct": 0.706,
+  "lift_at_10pct": 7.059,
+  "brier": 0.04,
+  "log_loss": 0.148,
+  "roc_auc 95% CI": "0.85-0.97"
+ },
+ "onnx_parity_max_abs_diff": 1.1360601115395497e-07,
+ "vs_demand_index": {
+  "delta_roc_auc": 0.0151,
+  "delta_roc_auc_ci95": [
+   -0.0007,
+   0.0322
+  ],
+  "delta_pr_auc": 0.0209,
+  "delta_pr_auc_ci95": [
+   -0.2087,
+   0.1092
+  ]
+ },
+ "permutation_importance": [
+  {
+   "feature": "builtup_share",
+   "auc_drop": 0.03036,
+   "sd": 0.01402
+  },
+  {
+   "feature": "education_count",
+   "auc_drop": 0.0242,
+   "sd": 0.00849
+  },
+  {
+   "feature": "road_density",
+   "auc_drop": 0.01927,
+   "sd": 0.01078
+  },
+  {
+   "feature": "commercial_density",
+   "auc_drop": 0.00819,
+   "sd": 0.00142
+  },
+  {
+   "feature": "log_population_density",
+   "auc_drop": 0.00767,
+   "sd": 0.00896
+  },
+  {
+   "feature": "population_density",
+   "auc_drop": 0.00053,
+   "sd": 0.00651
+  },
+  {
+   "feature": "residential_density",
+   "auc_drop": 0.00014,
+   "sd": 0.0002
+  }
+ ],
+ "versions": {
+  "python": "3.13.5",
+  "scikit-learn": "1.7.1",
+  "xgboost": "3.0.4",
+  "onnxruntime": "1.20.1"
+ }
+}
