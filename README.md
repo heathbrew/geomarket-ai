@@ -13,6 +13,8 @@ with two commands.
 | `gods-eye-view/` | Fork of the open-source [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) 3D globe with the added `geomarket-intelligence` layer (MIT, see its `LICENSE`) |
 | `paper/` | Term paper (research-paper format) |
 
+**Live site (GitHub Pages, no server): https://heathbrew.github.io/geomarket-ai/**
+
 Two ways to run it:
 
 1. **Full local stack** (globe + API): `1.start` then `2.run`, below.
