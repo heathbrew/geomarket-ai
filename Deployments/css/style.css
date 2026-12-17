@@ -36,3 +36,5 @@ ul.plain { list-style:none; padding:0; margin:0 0 8px; } ul.plain li { padding:2
 .figs img { max-width:100%; border:1px solid var(--line); border-radius:6px; margin-bottom:8px; background:#fff; }
 canvas { max-width:100%; border:1px solid var(--line); border-radius:6px; margin-top:8px; }
 footer { padding:10px 16px 24px; color:var(--muted); font-size:12px; } code { background:var(--bg); padding:1px 4px; border-radius:4px; }
+
+.card.explain { background:var(--bg); border-style:dashed; } .card.explain h2 { color:var(--accent); } .card.explain p { margin:0 0 6px; } .card.explain ul { margin:4px 0 0; padding-left:18px; } .card.explain li { margin:3px 0; }

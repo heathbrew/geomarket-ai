@@ -27,6 +27,9 @@
 
 <main>
 <section class="screen on" id="overview">
+  <div class="card explain"><h2>In plain words: The fact sheet</h2>
+    <p>Bhubaneswar is cut into 1,558 small squares, each about 500 m wide. This page says what we know about them: how many places, how many fast-food rivals, and how well the model works.</p>
+    <ul><li><b>0.913</b> is like a test mark out of 1. On areas it had never seen, the model put squares in the right order (looks like an outlet area vs. does not) about 91% of the time. 0.5 would be a coin toss.</li><li><b>Under-served cells</b> are busy squares with no outlet of their own but a rival right next door.</li><li>Everything here is computed in your browser from saved files. Nothing is sent anywhere.</li></ul></div>
   <div class="grid2">
     <div class="card"><h2>Dataset</h2><dl class="kv" id="ov-data"></dl></div>
     <div class="card"><h2>Trained model</h2><dl class="kv" id="ov-model"></dl>
@@ -38,6 +41,9 @@
 </section>
 
 <section class="screen" id="opportunity">
+  <div class="card explain"><h2>In plain words: Where should the next outlet go?</h2>
+    <p>Each square is coloured by how attractive it looks: green is best, yellow is middling, grey is weak. Red dots are existing rivals. A white outline marks an under-served square.</p>
+    <ul><li><b>Example:</b> pick "Model: suitable but no outlet yet" to see squares that look like outlet areas but have none. That is your hunting ground for site visits.</li><li><b>Try the sliders:</b> if students matter more to you, raise "nearby colleges". The map re-ranks instantly.</li><li><b>Click any square</b> for a short report on why it scored the way it did.</li><li>It gives a shortlist to go and look at. It does not predict how much money a site would make.</li></ul></div>
   <div class="grid2">
     <div class="card"><h2>Opportunity map</h2>
       <div class="row"><label for="layer" class="inline">Colour by</label>
@@ -65,6 +71,9 @@
 </section>
 
 <section class="screen" id="competitors">
+  <div class="card explain"><h2>In plain words: Where are rivals bunched together?</h2>
+    <p>This groups the 149 rival outlets that sit close together into coloured clusters, and leaves lone outlets grey.</p>
+    <ul><li><b>Radius</b> is how close counts as "together". <b>Minimum outlets</b> is how many make a group.</li><li><b>Example:</b> at 300 m and 3 outlets there are 17 crowded zones holding 86 outlets. The other 63 stand alone.</li><li>Crowded zones show where rivals already compete hard. Lone outlets show where a rival has the area to itself.</li></ul></div>
   <div class="grid2">
     <div class="card"><h2>Competitor clusters (DBSCAN, in your browser)</h2><div class="map" id="map-comp"></div></div>
     <div>
@@ -78,6 +87,9 @@
 </section>
 
 <section class="screen" id="whatif">
+  <div class="card explain"><h2>In plain words: Try a site that does not exist yet</h2>
+    <p>Describe an imaginary spot with the sliders: people nearby, shops, homes, roads, colleges, how built-up it is. The saved model then says how much that spot looks like places that already host an outlet.</p>
+    <ul><li><b>Example:</b> a quiet edge-of-town spot scores about 1.8%, meaning it looks little like outlet areas. Type a real cell code such as g017_020 and press Load to start from a real place, then change one slider to see what moves the score.</li><li>A high number means "looks like existing outlet areas". It does not mean "will make a profit".</li></ul></div>
   <div class="grid2">
     <div class="card"><h2>What-if: score a hypothetical site with the saved model</h2>
       <p class="muted">Set the surroundings of a site. The ONNX model saved by the notebook runs in your browser and returns a suitability probability.</p>
@@ -89,6 +101,9 @@
 </section>
 
 <section class="screen" id="analyst">
+  <div class="card explain"><h2>In plain words: Ask a plain question, get an answer with proof</h2>
+    <p>Type or click a question such as "Which locations have relatively low competitor density?". The page answers from the saved data and shows the evidence.</p>
+    <ul><li><b>It never makes things up.</b> If you ask what customers complain about, it says that needs licensed review data, which this project does not have.</li><li>It is a question-and-answer lookup over our own tables, not a chatbot.</li></ul></div>
   <div class="grid2">
     <div class="card"><h2>Ask the analyst</h2>
       <p class="muted">Answers come from the precomputed data with the evidence shown. It does not invent conclusions.</p>
@@ -100,6 +115,9 @@
 </section>
 
 <section class="screen" id="tools">
+  <div class="card explain"><h2>In plain words: Two small extra tools</h2>
+    <p>These show what the project could do with more data. Both run only on your device; nothing is uploaded.</p>
+    <ul><li><b>Review text analysis:</b> paste customer reviews, one per line. It marks each as positive or negative, tags topics such as price, service or parking, and spots brand and place names. <i>Example:</i> "No parking available and too expensive" is tagged negative, about parking and price.</li><li><b>Change detection:</b> upload a "before" and an "after" picture of the same place and it highlights what changed, for example new buildings. Shadows and seasons can fool it.</li></ul></div>
   <div class="grid2">
     <div class="card"><h2>Review text analysis</h2>
       <p class="muted">One review per line. Word-list sentiment, six aspects and entity matching run locally; nothing is uploaded.</p>
@@ -119,6 +137,9 @@ KFC charged Rs. 450 for a small meal</textarea>
 </section>
 
 <section class="screen" id="models">
+  <div class="card explain"><h2>In plain words: How good is the model, and how do we know?</h2>
+    <p>This is the report card. We tested the model on whole neighbourhoods it never saw during training, because neighbouring squares look alike and a random test would flatter it.</p>
+    <ul><li><b>ROC-AUC</b>: the test mark out of 1 (0.5 = guessing, 1 = perfect).</li><li><b>Baselines</b> are simple rules of thumb, such as "just use population". A model is only useful if it beats them. Ours beats guessing, population alone and built-up land alone, but is not clearly better than our hand-weighted demand index. We show that openly.</li><li><b>Confidence interval (CI)</b> is the range the true mark probably lies in. A wide range means little data (we have only 79 outlet squares).</li></ul></div>
   <div class="card"><h2>Saved models and how good they are</h2><div id="models-status"></div></div>
   <div class="grid2">
     <div class="card"><h2>Held-out spatial test</h2><div id="m-test"></div></div>
@@ -130,6 +151,9 @@ KFC charged Rs. 450 for a small meal</textarea>
 </section>
 
 <section class="screen" id="about">
+  <div class="card explain"><h2>In plain words: Where the data comes from and what to be careful about</h2>
+    <p>Every number on this site comes from free, open sources. The licences are listed below, and the steps to rebuild everything yourself.</p>
+    <ul><li><b>Be careful:</b> places come from volunteers and open maps, and nobody has visited them to check. The score is a hand-weighted index, there are no sales or review data, and this is one city at one point in time.</li><li>Use the results to decide where to look first, then verify on the ground.</li></ul></div>
   <div class="card"><h2>Data and licences</h2><ul id="attrib"></ul>
     <p class="muted" id="notes"></p></div>
   <div class="card"><h2>How to reproduce</h2>
