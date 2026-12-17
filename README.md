@@ -1,5 +1,9 @@
 # GeoMarket AI
 
+### **Open the live site: https://heathbrew.github.io/geomarket-ai/**
+
+> Runs entirely in your browser (no server). Every tab starts with an "In plain words" panel that explains what it shows.
+
 Competitor intelligence and market-opportunity detection for quick service restaurants (QSR). Pilot city:
 **Bhubaneswar, Odisha**. The repository bundles two parts and the **real dataset**, so a fresh clone runs locally
 with two commands.
@@ -12,8 +16,6 @@ with two commands.
 | `GeoMarket-AI/` | Python backend (FastAPI): data pipeline, scoring, NLP/vision modules, five-screen web app, tests, **the real dataset in `data/`** |
 | `gods-eye-view/` | Fork of the open-source [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) 3D globe with the added `geomarket-intelligence` layer (MIT, see its `LICENSE`) |
 | `paper/` | Term paper (research-paper format) |
-
-**Live site (GitHub Pages, no server): https://heathbrew.github.io/geomarket-ai/**
 
 Two ways to run it:
 
